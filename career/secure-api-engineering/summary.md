@@ -45,7 +45,7 @@ Every unit carries a bar. The bar says how long to spend and what "done" means, 
 
 ## 🔁 How a session runs
 
-The session protocol — the chunk loop, the Ladder, the three in-session check formats, and the Learning notes convention — **is now evergreen and lives in `/learn`** (`.claude/commands/learn.md`). It was invented here during the sprint and promoted out on 2026-08-13 so every track gets it. Nothing about it is track-specific anymore.
+The session protocol — the chunk loop, the Ladder, the three in-session check formats, and the Learning notes convention — **is now evergreen and lives in `/learn`** (the root `learn` skill; this repo's settings are in `LEARNING.md`). It was invented here during the sprint and promoted out on 2026-08-13 so every track gets it. Nothing about it is track-specific anymore.
 
 The two things still specific to this track:
 - **Chunks are predeclared** per section below (`1.A`, `4.C`, …), so a session can stop cleanly mid-section.

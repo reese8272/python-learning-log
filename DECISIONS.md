@@ -4,6 +4,36 @@ A log of explicit design decisions that change or deviate from what the planning
 
 ---
 
+## 2026-11-30 — The commands move out of this repo to the Claude root; `LEARNING.md` is added
+
+*Made outside an `/audit`. The Change Window was raised before any file was touched, with a recommendation to park the change for the next audit. Reese chose to waive the rule for this one run ("Do it now and waive the rule"). Audit #3 should ratify or cut it.*
+
+**What changed or was decided**
+
+1. **The ten commands in `.claude/commands/` no longer live in this repo.** `checkin`, `reflect`, `audit`, `weekly-review`, `monthly-review`, `brutally-honest` and `organize-brain-dump` moved to the Claude root (`~/.claude/commands/`) so they run from any directory. Each one finds this repo through a registry kept at the root. Their wording is unchanged apart from paths.
+2. **`learn`, `sharpen` and `drill` became one root skill, `/learn`**, with `drill` and `sharpen` as modes (`/drill` and `/sharpen` still work as aliases). The method, the depth bars, the Ladder and the banking rule are the same; they are now written once instead of once per project.
+3. **New file: `LEARNING.md` at the repo root.** It holds what was specific to this repo in the old `/learn` command: no active track, a bare `/learn` means `/learn new`, where the queue, the ledger, the logs and the worksheets live, the paused-catalog tokens, and the defect catalog. It is a pointer file; the queue and the logs did not move.
+4. **Four commands pointed at a folder that no longer exists** (`/home/user/python-learning-log/`): `reflect`, `weekly-review`, `monthly-review` and `organize-brain-dump`. Fixed as part of the move.
+5. **Repair:** the old `/learn` command still marked `api` as the active track against its own banner (listed for audit #3 on 2026-11-13). The contradiction is gone because that text is gone.
+6. **The copy of the `issue-workflow` skill in `.claude/skills/` is removed.** The root copy always took precedence over it, so it never ran.
+
+**Why**
+
+- A project command that shares a name with a root one never runs, so copies kept in several projects drift without anyone noticing. The learning method already existed in two places and the two had drifted.
+- The commands could only be run from inside this repo. A check-in or a drill should not need a change of directory.
+
+**What did not change**
+
+- No track was un-paused, no habit was added, and no file in `career/`, `readings/`, `habits/` or `reflections/` moved. The nightly build reads only `agenda.md` and `habits/tracker.md`, so it is unaffected.
+- This repo is public. `LEARNING.md` uses generic wording only; nothing from private work was written here.
+
+**Source / evidence**
+
+- Claude Code documentation on skill precedence, fetched 2026-11-30: https://code.claude.com/docs/en/skills ("Enterprise over personal, and personal over project").
+- The pre-change commands are kept in git history here (last present at the commit before this change).
+
+---
+
 ## 2026-11-13 — The Depth queue is re-seeded: a 22-unit AI Engineer list, and the catalog gains the section it never had
 
 *Made outside an `/audit`, on Reese's direct instruction (`/issue-workflow learning-path ship`). It was shaped to stay inside the Change Window: no command was edited, no track was un-paused, and no new system file was added beyond the handoff file the workflow overlay names. Audit #3 should ratify it or cut it.*

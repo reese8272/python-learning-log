@@ -8,7 +8,7 @@ The prioritized list of concepts to grill with `/sharpen`. Seeded from Reese's o
 
 **Where this sits in the pipeline:** real work (Craft / Business) → a capture → **`/sharpen` (this queue — defend cold)** → `/drill` (retain). `/learn new <topic>` feeds in when a capture needs real teaching. A unit learned via `/learn` lands here to be defended. Concepts from his own shipped code start here directly (already built, just need defending). Two ledgers: this file tracks *acquisition/defense*; `CAREER_LOG.md` tracks *mastery + review cadence*.
 
-**Depth bars** (see `.claude/commands/sharpen.md`), which replaced Tier 1/Tier 2 on 2026-08-13:
+**Depth bars** (see `LEARNING.md`; the method lives with the `/learn` skill), which replaced Tier 1/Tier 2 on 2026-08-13:
 - **`[A]` BUILD IT** → mechanism + why-this-over-that + failure mode, cold and unaided. **95% is a miss.**
 - **`[B]` EXPLAIN IT** → the decision only. "When I'd reach for it and the one-line why" is a complete pass; don't grade internals.
 - **`[C]` NAME IT** → **deliberately not in this queue.** Defending "what Shield Standard is" cold is ceremony.

@@ -85,7 +85,7 @@ The post-meds window is a **routing input**, not a reservation: if it's open whe
 
 `/audit` is the mechanism Phase 3 is built around. It runs **weekly during the transition, monthly once lanes are stable**, and always on **evidence, not memory**: commits by type, days since each lane moved, floor hit rate, day-type distribution, real streaks.
 
-Five passes: **Evidence → Lane → Habit → Subtraction → The one change.** Full spec in `SYSTEM.md` Layer 5 and `.claude/commands/audit.md`.
+Five passes: **Evidence → Lane → Habit → Subtraction → The one change.** Full spec in `SYSTEM.md` Layer 5 and the `/audit` command (`~/.claude/commands/audit.md`; the commands moved out of this repo on 2026-11-30, see `DECISIONS.md`).
 
 Two rules from it bind every session in this repo, not just audits:
 

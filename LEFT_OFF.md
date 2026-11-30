@@ -17,7 +17,8 @@ The Depth queue was re-seeded. `career/concept_queue.md` now opens with **The AI
 ## Open, for audit #3
 
 - Ratify or cut the 2026-11-13 queue change (it was made outside an audit, on direct instruction).
-- `.claude/commands/learn.md` still marks `api` as the active track, against its own banner.
+- Ratify or cut the 2026-11-30 command move (made outside an audit; Reese waived the Change Window for that run). The ten commands now live at the Claude root and `LEARNING.md` holds this repo's learning settings; see `DECISIONS.md`.
+- Resolved by that move: the old `/learn` command marking `api` as the active track against its own banner.
 - The client work shipped since September sits in no lane and has no `business/LEDGER.md` row.
 - The nightly build's output condition (at least 8 non-reserve blocks) has not been checked since 09-15.
 
