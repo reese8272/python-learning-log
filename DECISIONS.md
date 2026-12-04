@@ -4,6 +4,51 @@ A log of explicit design decisions that change or deviate from what the planning
 
 ---
 
+## 2026-12-04 — The 90-day decision: floors, one push (Ian), and everything else ranked below it
+
+*A priorities decision, made by Reese in a planning session and routed in from a brain dump. It is not a system change: no rule, command, template or tracker was edited. Everything it implies for the system is listed at the bottom and waits for `/audit` #3.*
+
+**What changed or was decided**
+
+For 90 days, 2026-12-04 → 2026-03-04, everything is in exactly one of five modes:
+
+| Mode | What | Lane | The rule |
+|---|---|---|---|
+| **Floors** | Wife, kids, movement, sleep, fun | 🏡 Home | On the calendar before work. Never traded. |
+| **Push** | Ian's work, which *is* the business | 🛠 Business | 10 hrs/week: 2 hrs a day, Mon–Fri, block #1, before 5:00. Weekends are a bonus. |
+| **Maintain** | Cognizant | 💼 Craft | 4–6 hrs/day, deliverables hit. |
+| **Respond** | The startup client (D.) | 🛠 Business | Top priority when they call. Zero planning time otherwise. |
+| **Wait** | The job lead (K.) | none | One follow-up date (2026-12-11, then every two weeks), then off the mind. |
+
+- **Learning is not a fifth track.** It is whatever the paid work in front of him demands.
+- **Side projects: none.** Nothing new starts this quarter.
+- **Re-rank trigger:** the job lead coming through. Nothing else reopens the ranking before 03-04.
+
+**What this deviates from**
+
+- **Craft moves from an engine to "maintain."** The Monthly text in `agenda.md` (Aug → Sep) has "own the Cognizant role" as engine #1 of two. For this quarter the push is Business alone.
+- **The Business number goes from an 8 hrs/week ceiling to a 10 hrs/week push.** The ceiling was set at `/audit` #1 (2026-09-08) as a maximum on a lane that had never recorded a rep. The 10 is a target. The ledger still says 8; the audit resolves it.
+- **The products are out of the picture for the quarter.** "Ian's work *is* my business" replaces "contract work is the bridge; the products are the destination" (same Monthly text). The Editor was already shelved 09-08.
+- **A fifth mode exists that has no lane** (the job lead). The four-lane rule is unchanged; this is an outcome being waited on, not work.
+
+**Why**
+
+- The question was never "which system." It was what to prioritize. What he values most is being a husband and a father; what energizes him is progress in business and career. Those stop competing once family and health are fixed floors and career is the one thing pushed. *The danger is only a push with no boundary.*
+- **The fear:** wasting his life, or picking the wrong thing. **The answer:** Ian's work pays off in every future — income now, the business later, portfolio if a better job lands. It cannot be the wrong pick.
+
+**Source / evidence**
+
+- Reese's planning session, 2026-12-04. Full record: `misc/reflection_log/2026-12-04.md`. Ian detail: `business/reflection_log/2026-12-04.md`.
+- Repo state at the time: Card frozen at 2026-09-15 (80 days), audit #3 overdue since 09-22, nightly build paused since 10-23, Ian's ledger row blank across two audits.
+
+**Waiting for `/audit` #3 — not done here**
+
+Roles into `SYSTEM.md` Layer 0 · the floors into `habits/tracker.md` · the evening check-in as the daily entry point and the nightly build's input (replacing Notion) · check-in posture · the 8-hour ceiling · a ledger row for the startup client · the `summary.md` layout. One line each in `PARKING.md`; the full agenda is section 7 of the dated entry.
+
+**Date:** 2026-12-04
+
+---
+
 ## 2026-11-30 — The commands move out of this repo to the Claude root; `LEARNING.md` is added
 
 *Made outside an `/audit`. The Change Window was raised before any file was touched, with a recommendation to park the change for the next audit. Reese chose to waive the rule for this one run ("Do it now and waive the rule"). Audit #3 should ratify or cut it.*

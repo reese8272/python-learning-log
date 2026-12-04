@@ -30,6 +30,22 @@ This costs one line to obey. It removes the only mechanism by which this system 
 
 2026-09-15 — **Raise the 3-block cap.** (Asked for at audit #2 — "a very very efficient schedule." **Parked, audit 1 of 3.** The cap is the Dalton & Spiller result and the nine-row Daily Protocol is the local body count: built 07-25, dark by 07-29. Revisit only after a full period where three blocks a day were actually worked.)
 
+*The seven lines below came out of the 2026-12-04 planning session. Detail, the cut list and the install order: `misc/reflection_log/2026-12-04.md` §7. Audit #3 adds at most one of them, after cutting.*
+
+2026-12-04 — **The evening check-in becomes the nightly build's input, replacing Notion.** He writes tomorrow's top three; the build places them. (Notion is no longer used, so the build has had no input since it was paused 10-23. This is the session's nominated one addition.)
+
+2026-12-04 — **Rewrite `agenda.md` "How a day works" around one entry point: a 5-minute, three-line check-in at 8:00, plus a 15-minute Sunday review that replaces that night's check-in.** (One front door instead of a route, a build and a check-in. Written-in-advance kill condition: a week with no entry means shrink it to one line, not redesign it.)
+
+2026-12-04 — **Scope `COACHING.md`'s "every session leaves a read" to the weekly review and the audit; the daily check-in only files and organizes.** (His words: a helper and an organizer, not "sounds like you're drifting.")
+
+2026-12-04 — **The Floor: keep it at two items, the brick plus the Ian block as the declared rep; the phone drawer (5:00–8:00) and the walking pad go in the tracker as installs, not floor.** (The session named five "floors" — wife, kids, movement, sleep, fun — and the tracker already has a Floor meaning something else. One of the two words has to move.)
+
+2026-12-04 — **Add the five roles (husband, father, business owner, engineer, myself) to `SYSTEM.md` Layer 0, each with what doing it well looks like a year out.** (The ranking was decided from roles, and the constitution doesn't hold them.)
+
+2026-12-04 — **Lanes: the startup client (D.) gets a second row in the Business lane and in `LEDGER.md`; the job lead gets no lane, only a follow-up date.** (Client work shipped since September sits in no lane.)
+
+2026-12-04 — **New order for every `summary.md` and for `readings/template.md`: this week's focus (one if-then line), principles list, chapter breakdowns, Connections & Application, Honest Takeaways, Entry log.** (He only ever looks at the first two; everything below is archive.)
+
 ---
 
 ## Killed / Built

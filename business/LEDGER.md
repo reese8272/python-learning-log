@@ -15,6 +15,8 @@
 | 2026-08-27 | *not set* | — | Superseded — the first `/audit` set it below. |
 | **2026-09-08** (`/audit` #1) | **8 hrs/week** | **0** (lane dark since creation) | Reese's number. Deliberately conservative — three lanes live and this one has never recorded a rep. Above 8 is a **scope conversation with Ian**, never a silent absorption into evenings and weekends. Raise it at an audit if the work genuinely outgrows it. |
 
+> **2026-12-04 — the 8 above is contradicted, not yet replaced.** The 90-day decision (`DECISIONS.md` 2026-12-04) makes Ian's work the push at **10 hrs/week: 2 hrs a day, Mon–Fri, block #1, before 5:00. Weekend hours are a bonus, never owed.** A ceiling is set at an audit, so this table is unchanged until `/audit` #3 resolves it. Note for that audit: the 10 is a *target* and the 8 was a *maximum* — they are different numbers, and the push needs both.
+
 ---
 
 ## The standing rule
@@ -45,7 +47,7 @@ If anything in **Owed** below has been outstanding more than 48 hours, every ses
 
 | # | Client / product | The work | Committed | Due | Status |
 |---|---|---|---|---|---|
-| 1 | Ian | *(still needs filling — what is he actually feeding you?)* | — | — | 🔴 **Undefined for 19 days, unchanged across two audits.** Now a Notion task dated 2026-09-16 (`Quick`, 15 min) rather than a standing complaint in this file. **At `/audit` #3 this either has content or the question becomes whether this lane is real** — a client lane whose work nobody can name for three weeks is a lane on paper only. |
+| 1 | Ian | *(still needs filling — what's actually in flight, one line each)* | **2026-12-04:** 10 hrs/week for 90 days (to 03-04) | First block **Mon 2026-12-07** | 🔴 **Still blank as of 2026-12-04**, and the Notion task that was meant to fill it (dated 09-16) is dead — Notion is no longer in use. What changed: the 90-day decision makes this lane **the push**, so the work is real even though this row can't name it yet. **Fill it at Monday's first block or at `/audit` #3, whichever comes first.** Generic wording only — this repo is public. |
 
 ---
 
@@ -53,9 +55,9 @@ If anything in **Owed** below has been outstanding more than 48 hours, every ses
 
 | Since | To whom | What | Days late |
 |---|---|---|---|
-| 2026-08-10 | The Editor lead | **The shelf message.** Originally a delay note; the 09-08 audit shelved the Editor, so this is now the message that says so honestly. **One send closes the oldest item in the system and the biggest open decision at once.** Telling a lead you're not building it beats a second confidently-chosen date. | **36** |
+| 2026-08-10 | The Editor lead | **The shelf message.** Originally a delay note; the 09-08 audit shelved the Editor, so this is now the message that says so honestly. **One send closes the oldest item in the system and the biggest open decision at once.** Telling a lead you're not building it beats a second confidently-chosen date. | **116** as of 2026-12-04 — *or already sent and never recorded* |
 
-> **This is the only row here, it is 36 days old, and it is five minutes.** Per the standing rule above, every session names it until it's sent. As of `/audit` #2 it is **a Notion task dated 2026-09-16** (`⚠️ Important` / `⏰ Urgent` / `Quick` / 5 min) — so for the first time it can actually be placed on the calendar rather than living only in this file. Naming it in a ledger for 36 days did not send it; that is itself the finding.
+> **This is the only row here.** Per the standing rule above, every session names it until it's sent. **2026-12-04: the log can't tell whether it went out.** It was a Notion task dated 09-16 and Notion is no longer in use, so the count above may be measuring a message that was sent in September. **Confirm it was sent, or close the row — one line either way.** On the `/audit` #3 agenda.
 
 ---
 

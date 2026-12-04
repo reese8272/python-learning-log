@@ -27,21 +27,32 @@ The one-stop shop for current goals and intentions across all time horizons. The
 ## 📍 The Card
 *Updated by `/today` and `/checkin` — this always reflects NOW, not history. (Older stopped-at lines live in git history.)*
 
-**Date:** 2026-09-15 (Tuesday) — **`/audit` #2 ran.** The finding was not about discipline. **The scheduler was starved, not broken:** it ran 5 of 5 weeknights flawlessly and wrote zero work blocks, because your Notion task list held **one** incomplete row — *My Personal Laundry*, dated 2026-02-27, tagged in a way the algorithm excludes. Nothing was entering the system from any direction.
+**Date:** 2026-12-04 (Friday) — **the 90-day decision.** Dec 4 → Mar 4. The question was never "which system." It was "what do I prioritize." *(This Card sat at 09-15 for 80 days. No backfilling — it starts from today.)*
 
-**Today:** 2026-09-15 · the build declares tomorrow at 9pm · Lane: —
-**Your move tomorrow:** open the calendar at the first sit-down, start the first `[auto:nightly-build]` block.
-**The floor:** 🧱 the brick + the day's declared rep (🟥 → the brick alone)
+**Today:** 2026-12-04 · planning session, no rep declared · Lane: —
+**Your move right now:** tape the Smile card to the edge of the monitor. Sixty seconds.
+**The floor:** 🧱 the brick + the day's declared rep (🟥 → the brick alone) — *unchanged until audit #3 says otherwise*
 
-> **🔁 WHAT CHANGED AT THE AUDIT — the short version.**
-> - **🎯 `/today` is retired.** 0 runs in 19 days across two audits. **The 🟩/🟨/🟥 declaration survives — it moved to the 9pm build.** The mechanism is kept; the carrier is replaced. You no longer run anything in the morning.
-> - **🌙 The build now DECLARES instead of proposing**, and its condition of life changed: **≥8 non-reserve blocks before the next audit, or it's retired.** Reserve-only nights count as zero. *(The old condition measured `/today` — a ratifier that had nothing to ratify. Unfalsifiable twice in two revisions.)*
-> - **🧠 Study finally has a pipe.** A standing weekday Notion row — *Depth rep — /drill or /sharpen*, `Flow`, 25 min — now enters the ranking like any other task. **Set it to repeat on weekdays; that's your 60-second install.**
-> - **✂️ Four things cut:** `/today`, the nightly-build glance, the shower affirmation stack (3rd ungraded audit), peak-window mindfulness (cue evicted 08-27 — *therapist homework, so decide consciously if it comes back*).
-> - **🅿️ Parked, not built:** a protected lunch block, and raising the 3-block cap. Both need a week of real data first.
-> - Full rationale: `DECISIONS.md` (2026-09-15).
+> **🎯 THE NEXT 90 DAYS — fixed floors, one push.**
+>
+> | Mode | What | Lane | The rule |
+> |---|---|---|---|
+> | **Floors** | Wife, kids, movement, sleep, fun | 🏡 Home | On the calendar before work. Never traded. |
+> | **Push** | Ian's work, which *is* the business | 🛠 Business | 10 hrs/week — 2 hrs a day, Mon–Fri, block #1, before 5:00. |
+> | **Maintain** | Cognizant | 💼 Craft | 4–6 hrs/day, deliverables hit. Right now: a small POC. |
+> | **Respond** | The startup client (D.) | 🛠 Business | Top priority when they call. Zero planning time otherwise. |
+> | **Wait** | The job lead (K.) | none | One follow-up date, then off my mind. |
+>
+> - **Learning is not a fifth track.** I learn what the paid work in front of me demands.
+> - **Side projects: none.** Nothing new starts this quarter.
+> - **Re-rank trigger:** the job lead comes through. Not before.
+> - Full rationale: `DECISIONS.md` (2026-12-04). The session itself: `misc/reflection_log/2026-12-04.md`.
 
-> ⚠️ **The one thing this audit gave up, written down so it isn't rediscovered the hard way.** The route was the human check that kept the build from becoming a grid. **The cap of 3 and the 60% budget are now the only things holding that line.** If a future audit finds days full of unworked auto-blocks, that's the nine-row protocol returning under a new name — **kill it, don't tune it.**
+> **🧭 On a bad week, re-read this.**
+> *The fear:* wasting my life, or picking the wrong thing to focus on.
+> *The answer:* Ian's work pays off in every future. It is income now, the business later, and portfolio if a better job lands. **It cannot be the wrong pick.**
+
+> ⚠️ **What on this page is still September, on purpose.** "How a day works" above and the Weekly and Monthly blocks below describe a system that has moved: the nightly build has been **paused since 10-23**, Notion is **no longer used**, and `/today` is long retired. Those are cuts for `/audit` #3, not edits for today. **Until it runs: nothing is placing blocks for you.** Monday's Ian block goes on the calendar by hand at Sunday's review, and the existing `/checkin` is the way in.
 
 **The Floor — weekdays:** 🧱 the brick + the day's declared rep.
 **The Floor — weekends:** weekends owe *nothing* professional. Weekend floor = the brick, or full presence with the kids. Any Craft or Business touch on a weekend is a bonus, never owed.
@@ -51,27 +62,27 @@ The one-stop shop for current goals and intentions across all time horizons. The
 
 ### 🚦 The lanes — current state
 
-| Lane | Mission | One rep = | Status as of 08-27 |
+| Lane | Mode this quarter | One rep = | Status as of 12-04 |
 |---|---|---|---|
-| 🏡 **Home** | The ground everything stands on | Undistracted presence | ❓ **Unread — and this is the open question from audit #2.** Last audit's read was "the time went to Home, and that's legitimate." Whether that's still true for 09-08 → 09-15 was asked and not answered. **It's the first item at audit #3.** |
-| 💼 **Craft** — Cognizant | Own the project; perform without AI, visibly | Predict a file → open it → one non-obvious decision → **what breaks if this is wrong** → verify live → one line logged | ⚫ **Dark — 49 days.** Last `career/reflection_log/` entry 07-28. One rep resets it. |
-| 🛠 **Business** — Ian + products | Convert skill into money that isn't hours | One delivery touch: a shipped slice, a client message sent, a decision closed | ⚫ **Dark — never moved.** `LEDGER.md` created 08-27; Ian's row still reads *"needs filling"* — unchanged across two audits. **Ceiling 8 hrs/wk.** Both available actions are now Notion tasks dated 09-16. |
-| 🧠 **Depth** — derived | Runs on the residue of the other two | One capture, one `/drill`, or one `/sharpen` | ⚫ **Dark — 28 days.** Last `/drill` 08-18. **As of 09-15 it finally has a scheduling pipe** — a standing weekday Notion row. First time this lane has ever been reachable by the router. |
+| 🏡 **Home** | **Floors** — never traded | Undistracted presence | Wife and kids own 5:00–8:00 and the evening after it. **Two things open:** a one-on-one slot per kid (simplest: one kid per weeknight, 15 minutes, their choice), and asking your wife what "showing up" looks like to her. |
+| 💼 **Craft** — Cognizant | **Maintain** — 4–6 hrs/day, deliverables hit | Predict a file → open it → one non-obvious decision → **what breaks if this is wrong** → verify live → one line logged | Not the push this quarter. Current work: a small POC. Last logged rep 07-28; nothing is owed for the gap. |
+| 🛠 **Business** — Ian · the startup client (D.) | **Push** (Ian, 10 hrs/wk) · **Respond** (D., when they call) | One delivery touch: a shipped slice, a client message sent, a decision closed | **First Ian block: Monday 12-07.** `LEDGER.md` still can't name the work — Ian's row is blank and D. has no row. The ledger's 8 hrs/wk ceiling contradicts the 10-hour push; audit #3 resolves it. |
+| 🧠 **Depth** — derived | **Not a fifth track** — learn what the paid work demands | One capture, one `/drill`, or one `/sharpen` | Last `/drill` 08-18. The queue was re-seeded 11-13 (22 units) and is waiting on ratification at audit #3. |
+
+*No lane: **the job lead (K.).** Last called Mon 11-30. Follow up **Fri 12-11**, then every two weeks. It stays out of the daily plan.*
 
 ---
 
-### ⚠️ The two things outstanding, oldest first
+### ⚠️ Outstanding, oldest first
 
-**1. 🧱 The brick — and the same one-tap question, now asked at two consecutive audits without an answer.**
-Nineteen dark nights. It survived 4/09, 5/01, 6/16, Jul 11–19, Jul 30–Aug 3, Aug 12–17, and a full vacation with zero scaffolding, because 15 minutes in bed never competed with family time.
+**1. 📨 The Editor shelf message — owed since 08-10, or sent and never recorded.**
+That is 116 days if it never went out. It lived as a Notion task and Notion is gone, so the log can't tell. **Confirm it was sent, or close the row — one line either way.** (`business/LEDGER.md` → Owed.)
 
-**Is the 10:25 alarm still on your phone?** Set 07-06. `COACHING.md`'s canonical cue diagnosis is *"the two weeks it held are the two weeks the phone alarm was set."* If it's gone, that's the whole finding and re-setting it is the whole fix. **This is the cheapest open item in the system and it has now outlived two audits.**
+**2. 🔍 `/audit` #3 — due 09-22.**
+This week, one sitting, with `misc/reflection_log/2026-12-04.md` §7 as the agenda. **Cut before adding.** Six cuts are already named; one addition is nominated (the evening check-in feeds the build).
 
-**2. 📨 The Editor shelf message. Owed 36 days.**
-Shelved at the 09-08 audit (`misc/reflection_log/2026-09-08.md`), so this is the honest message, not a delay note: you're not building it. **It is now a Notion task dated 09-16** — five minutes, and it closes the oldest open item in the system. A stated delay costs nothing; silence costs the relationship. (`business/LEDGER.md` → Owed.)
-
-**3. 🔁 Keep Notion fed. This is the new failure mode and it has no cue yet.**
-The build can only schedule what's in `My Task List`, and that list ran dry for 26 days without anyone noticing. **Three rows are seeded for 09-16.** If nothing goes in after that, 09-17 is another reserve-only night and the build retires at audit #3 on its own output condition — correctly.
+**3. 🛠 Ian's ledger row is still blank.**
+Blank across two audits. What's actually in flight, one line each — at Monday's first block or at the audit, whichever comes first.
 
 ---
 
@@ -85,7 +96,7 @@ The build can only schedule what's in `My Task List`, and that list ran dry for 
 | **`/sharpen`** | Defend cold at the depth bar. Walks `career/concept_queue.md`, seeded now by Craft and Business reps. **Defense is the rep that converts** — the one time learning visibly moved his career (07-28 → 07-29) it was a defense rep under real stakes. |
 | **`/learn new <topic>`** | On-demand acquisition when a capture is big enough to need teaching. Driven by what work threw at him — never by a roadmap position. |
 
-**🎯 Top of the queue as of 2026-11-13:** *The AI Engineer list* — 22 units in four passes, first section of `career/concept_queue.md`. **First rep: `/sharpen` unit 1, "the model reads, code decides."** (Why and sources: `DECISIONS.md` 2026-11-13. The rest of this Card is still dated 09-15 — `/checkin` is the way back in.)
+**🎯 Top of the queue as of 2026-11-13:** *The AI Engineer list* — 22 units in four passes, first section of `career/concept_queue.md`. **First rep: `/sharpen` unit 1, "the model reads, code decides."** (Why and sources: `DECISIONS.md` 2026-11-13.) **12-04:** learning is not a fifth track this quarter — the list is a map of what paid work may demand, not a schedule. Whether it stays the queue is audit #3's call.
 
 **The capture cue:** anything you couldn't explain today → one line, immediately. That line *is* the curriculum.
 
@@ -102,7 +113,7 @@ The build can only schedule what's in `My Task List`, and that list ran dry for 
 The number behind this rule: **28 system/card commits against 17 learn, 2 sharpen, 2 drill since 06-01.** System-tinkering is the most sophisticated procrastination available here, because from the inside it is indistinguishable from progress. *(This rewrite is itself a system change — it's legitimate because the life it describes actually changed, and because it **subtracted** far more than it added. The next one waits for an audit.)*
 
 **Last `/audit`: 2026-09-15** (#2) — route retired, build declares, §9 replaced with an output condition, 4 cuts, 1 addition, study given a pipe.
-**Next `/audit`: 2026-09-22.** Weekly cadence holds through the transition. It reads four things: **non-reserve blocks written (needs ≥8)**, brick nights, whether Ian's row in `LEDGER.md` is still a question mark, and — first item on the agenda — **the Home question this audit left open.**
+**Next `/audit`: #3 — overdue since 2026-09-22. This week, one sitting.** Agenda: `misc/reflection_log/2026-12-04.md` §7, plus nine lines in `PARKING.md`. It still owes two things from audit #2: the open Home question, and the build's ≥8-block condition (0 of 8 on 09-15, unchecked since, build paused 10-23).
 
 *A note on how audit #1 came about, kept honest: the nightly build was **built on 08-30 outside the Change Window** and ratified retroactively here. That's a real exception, it's recorded in `DECISIONS.md`, and the rule stands unchanged for everything else.*
 
@@ -110,21 +121,26 @@ The number behind this rule: **28 system/card commits against 17 learn, 2 sharpe
 
 ### 🧱 Builds (protect)
 
-- **🧱 The brick** — 10:25pm, phone on charger FIRST → book in hand. Survived a full vacation with zero scaffolding (07-13 → 07-19) and every collapse since April ended with it — **until this one.** 🔧 **Installing**, 19 dark nights. The backstop is the 10:25 phone alarm (set 07-06, **present state still unverified after two audits**). **This is the one habit being installed. Nothing else gets added on top of it.**
-- **🏋️ Movement** — the 6am gym build was paused for a hamstring (07-27) and never re-installed; it had only 1–3 days installed *before* the injury. **Phase 3 downgrades it to "20 minutes of anything, before the hardest thing when possible."** A recurring 8:00 Workout block sits on the calendar; whether it fires is unrecorded. Re-graft as a real build at an audit.
-- **🌙 The nightly build** — automated, 9pm Sun–Thu, **5/5 runs and never missed a night.** As of 09-15 it *declares* rather than proposes. **Its life now depends on output: ≥8 non-reserve blocks by 09-22.** The human half is one move — open the calendar, start the first block.
+- **🧱 The brick** — 10:25pm, phone on charger FIRST → book in hand (Carnegie). **One cue, two jobs:** it is also the fixed part of sleep — when I fall asleep isn't mine to control, when the phone goes down is. 🔧 **Installing.** Restarts tonight.
+- **😊 This week's principle — Smile.** *If I see someone — my wife, the kids, anyone — then I smile first, before I say anything.* The install is a notecard on the edge of the monitor. **It isn't installed until it's taped.** Backlog and rules: `readings/how-to-win-friends-and-influence-people/summary.md`.
+- **🚶 Movement** — the walking pad beside the desk, ~20 minutes after dropoff (bad day: 5). Already happening as of 12-04. The tracker still lists *Daily walk — never had a cue*; it has one now, and audit #3 gives it a verdict.
+- **🌙 The nightly build** — ⏸ **paused since 10-23.** It reads Notion, which is no longer used, and its live prompt is the pre-09-15 one. Audit #3 either retires it on its output condition or brings it back reading the evening check-in. Until then no blocks are placed automatically.
+
+**Install order — not everything at once:** week 1, the evening check-in and the Ian block · week 2, the phone drawer, 5:00–8:00.
 
 **Streaks:** all restart today. No commentary, no archaeology.
 - 🧱 Brick: 0 — restarts tonight
-- 🌙 **Non-reserve blocks written: 0 of 8** — this counter now decides whether the build lives. It is a measure of *the machine*, not of you: it only moves if Notion has tasks in it.
-- 💼 Craft reps: 0 · 🛠 Business reps: 0 · 🧠 Depth reps: 0
+- 💼 Craft reps: 0 · 🛠 Business reps: 0 (first Ian block Mon 12-07) · 🧠 Depth reps: 0
 
-**Stopped at:** 09-15 — `/audit` #2. The scheduler was found starved, not broken (5 runs, 0 work blocks, 1 February task in Notion). Route retired; the build declares; §9 now measures output; 4 cuts, 1 addition; 3 real tasks seeded for 09-16 including a standing Depth rep.
+**Stopped at:** 12-04 — planning session routed into the log. The 90-day decision is in `DECISIONS.md`; the system changes it implies are parked for audit #3 and nothing was built.
 
-**Next step, in this order — and it is deliberately short:**
-1. **Check the phone for the 10:25 alarm.** One tap. Asked at two audits now.
-2. **Open Notion and set the Depth rep row to repeat on weekdays.** 60 seconds. That's the study lane's install.
-3. **Tomorrow morning: open the calendar and start the first block.** No command to run.
+**Next step, in this order:**
+1. **Today:** tape the Smile card. Sixty seconds.
+2. **Tonight, 10:25:** phone on the charger, Carnegie in hand.
+3. **Sunday 12-06:** 15-minute weekly review. Write Monday's top three. Talk the plan through with my wife.
+4. **Monday 12-07:** first Ian block, before anything else.
+5. **This week, one sitting:** `/audit` #3. Cut before adding.
+6. **Friday 12-11:** follow up with K.
 
 *Nothing else is owed. The dark lanes carry no debt — and the 🟥 rule is unchanged: a declared small day is a complete day.*
 
