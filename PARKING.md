@@ -26,27 +26,7 @@ This costs one line to obey. It removes the only mechanism by which this system 
 
 <!-- add lines below; do not build them -->
 
-2026-09-15 — **Protected lunch carve-out** in the nightly build (never schedule over ~12:00–13:00). (Asked for directly at audit #2 as part of the energy curve. **Parked, audit 1 of 3** — on the current calendar the only Flow window is 10:40–14:00, so a hard lunch block would cut it roughly in half. Revisit at audit #3 with a week of real placed blocks showing whether lunch is actually getting eaten through.)
-
-2026-09-15 — **Raise the 3-block cap.** (Asked for at audit #2 — "a very very efficient schedule." **Parked, audit 1 of 3.** The cap is the Dalton & Spiller result and the nine-row Daily Protocol is the local body count: built 07-25, dark by 07-29. Revisit only after a full period where three blocks a day were actually worked.)
-
-*The eight lines below came out of the 2026-12-04 planning session. Detail, the cut list and the install order: `misc/reflection_log/2026-12-04.md` §7. Audit #3 adds at most one of them, after cutting.*
-
-2026-12-04 — **The evening check-in becomes the nightly build's input, replacing Notion.** He writes tomorrow's top three; the build places them. (Notion is no longer used, so the build has had no input since it was paused 10-23. This is the session's nominated one addition.)
-
-2026-12-04 — **Rewrite `agenda.md` "How a day works" around one entry point: a 5-minute, three-line check-in at 8:00, plus a 15-minute Sunday review that replaces that night's check-in.** (One front door instead of a route, a build and a check-in. Written-in-advance kill condition: a week with no entry means shrink it to one line, not redesign it.)
-
-2026-12-04 — **Scope `COACHING.md`'s "every session leaves a read" to the weekly review and the audit; the daily check-in only files and organizes.** (His words: a helper and an organizer, not "sounds like you're drifting.")
-
-2026-12-04 — **The Floor: keep it at two items, the brick plus the Ian block as the declared rep; the phone drawer (5:00–8:00) and the walking pad go in the tracker as installs, not floor.** (The session named five "floors" — wife, kids, movement, sleep, fun — and the tracker already has a Floor meaning something else. One of the two words has to move.)
-
-2026-12-04 — **Add the five roles (husband, father, business owner, engineer, myself) to `SYSTEM.md` Layer 0, each with what doing it well looks like a year out.** (The ranking was decided from roles, and the constitution doesn't hold them.)
-
-2026-12-04 — **Lanes: the startup client (D.) gets a second row in the Business lane and in `LEDGER.md`; the job lead gets no lane, only a follow-up date.** (Client work shipped since September sits in no lane.)
-
-2026-12-04 — **New order for every `summary.md` and for `readings/template.md`: this week's focus (one if-then line), principles list, chapter breakdowns, Connections & Application, Honest Takeaways, Entry log.** (He only ever looks at the first two; everything below is archive.)
-
-2026-12-04 — **Cut the Business weekly ceiling as a rule** — the table in `LEDGER.md`, the paragraph in `CLAUDE.md`, the client-load-creep guard in `SYSTEM.md` — and replace it with a 10 hrs/week minimum bounded by the 5:00 stop and the weekend. (His call on 12-04: "10 hour minimum, no max." The decision is made and logged; only the doc edits wait.)
+2026-12-04 — **New order for every `summary.md` and for `readings/template.md`: this week's focus (one if-then line), principles list, chapter breakdowns, Connections & Application, Honest Takeaways, Entry log.** (He only ever looks at the first two; everything below is archive. **Parked, audit 1 of 3** at `/audit` #3: the one addition went to the check-in. The Carnegie summary already carries its focus and principles at the top, so the template change waits until a second book needs it.)
 
 ---
 
@@ -60,3 +40,12 @@ This costs one line to obey. It removes the only mechanism by which this system 
 | 2026-09-08 | **The nightly build** (automated 9pm scheduler → 3 cued calendar blocks) | ✅ **Built** — audit 1's one addition, on probation with a start condition. Never parked; built outside the Change Window on 08-30 and ratified retroactively at the audit. Paid for with 5 subtractions. See `SCHEDULER.md`, `DECISIONS.md` 2026-09-08. |
 | 2026-09-15 | `/plan-tomorrow` — run the nightly build on demand instead of waiting for 9pm | ❌ **Killed** at audit #2. Its own revisit trigger was *"once the nightly build has cleared its start condition"* — and that condition was retired at this audit as unfalsifiable. The trigger no longer exists, and the underlying complaint (plans go stale after 9pm) has never been observed, because until 09-16 the build had never written a plan. Re-propose it only if a real stale-plan problem shows up in evidence. |
 | 2026-09-15 | **The build declares the day type** (replacing `/today`'s ratification) | ✅ **Built** — audit 2's one addition, after 4 subtractions. See `DECISIONS.md` 2026-09-15. |
+| 2026-12-04 | **Protected lunch carve-out** in the nightly build (parked 09-15) | ❌ **Killed** at audit #3 — the build it would have tuned was retired. |
+| 2026-12-04 | **Raise the 3-block cap** (parked 09-15) | ❌ **Killed** at audit #3 — the build is retired, and the cap of three survives as a rule of the check-in. |
+| 2026-12-04 | **The evening check-in becomes the nightly build's input**, replacing Notion | ❌ **Killed** as written — there is no build to feed. What it was for (he names tomorrow's top three and something places them) is inside the rewritten check-in. |
+| 2026-12-04 | **One entry point: a 5-minute, three-line evening check-in that fits tomorrow's anchors, plus a 15-minute Sunday review** | ✅ **Built** — audit 3's one addition, after seven subtractions. The command was rewritten; `agenda.md` "How a day works" follows it. Kill condition written in advance: a week with no entry shrinks it to one line. |
+| 2026-12-04 | **The daily check-in organizes only** (no read) | ✅ Done as part of the check-in rewrite — a narrowing of `COACHING.md`, not an addition. |
+| 2026-12-04 | **The Floor: the brick + the Ian block**; walking pad and phone drawer as installs | ✅ Decided at audit #3 — the floor stays two items. |
+| 2026-12-04 | **The five roles in `SYSTEM.md` Layer 0** | ✅ Done — they replaced the "two engines" route paragraph, one out, one in. |
+| 2026-12-04 | **Lanes: a ledger row for the startup client; no lane for the job lead** | ✅ Done — `business/LEDGER.md`. |
+| 2026-12-04 | **Cut the Business weekly ceiling** | ✅ Cut — replaced by a 10 hrs/week minimum bounded by the 5:00 stop and the weekend. |

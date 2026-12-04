@@ -2,7 +2,7 @@
 
 Project-specific instructions for Claude Code. These override global defaults where they conflict.
 
-**Rewritten 2026-08-27 for Phase 3.** If something here contradicts an older doc in this repo, this file and `SYSTEM.md` win — and the older doc should be fixed at the next `/audit`, not quietly worked around.
+**Rewritten 2026-08-27 for Phase 3; amended at `/audit` #3 (2026-12-04).** If something here contradicts an older doc in this repo, this file and `SYSTEM.md` win — and the older doc should be fixed at the next `/audit`, not quietly worked around.
 
 ---
 
@@ -10,23 +10,21 @@ Project-specific instructions for Claude Code. These override global defaults wh
 
 This is a personal journaling repo with a single owner. **Always commit and push directly to `main`.** No feature branches, no PRs. Every session ends with a clean push to main.
 
-**Since 2026-09-08 this is a dependency, not hygiene.** The nightly build reads this repo over `raw.githubusercontent.com/reese8272/python-learning-log/main/…` — the WSL UNC path does not mount for the scheduled task. **It therefore sees the last pushed state, not the working tree.** An unpushed Card means tomorrow gets planned against stale context. If a session changes the Card and does not push, it has broken the scheduler, silently.
+**The Card is read from the pushed state** — on the phone, and by the next session. A session that changes the Card and does not push has left a stale Card, which is a system bug.
 
-*(Note the remote is still named `python-learning-log`. Renaming the GitHub repo breaks the scheduler's URLs — it will report the gap rather than fail silently, but the task prompt in `.claude/nightly-build-prompt.md` would need updating.)*
+*(The remote is still named `python-learning-log`.)*
 
 ---
 
 ## The Blueprint
 
-`SYSTEM.md` (repo root) is the constitution — the whole system in one place: identity → chemistry → **the four lanes** → the router → the floor → **the audit** → feedback loops, plus the Cue Map and the Failure-Mode Playbook. When a question is about how the *system itself* works, why a rule exists, or what to do when something breaks, start there. The sections below are the operating rules; SYSTEM.md is the design they come from.
-
-**`SCHEDULER.md`** (repo root, added 2026-09-08) is the third root doc: the spec for the automated nightly build — what it reads, the evidence behind every placement rule, the guardrails, and the start condition that retires it. It governs one narrow thing (a proposal written into tomorrow's calendar) and has **no authority over the route**. The operational prompt lives at `.claude/nightly-build-prompt.md`; when the two disagree, `SCHEDULER.md` is the spec and the prompt is the bug.
+`SYSTEM.md` (repo root) is the constitution — the whole system in one place: identity → chemistry → **the four lanes** → the day → the floor → **the audit** → feedback loops, plus the Cue Map and the Failure-Mode Playbook. When a question is about how the *system itself* works, why a rule exists, or what to do when something breaks, start there. The sections below are the operating rules; SYSTEM.md is the design they come from.
 
 ---
 
 ## Coaching Posture — mentor, not therapist
 
-`COACHING.md` (repo root) governs **every** conversation in this repo — the coaching skills (`/reflect`, `/weekly-review`, `/monthly-review`, `/checkin`, `/audit`, `/brutally-honest`) *and* ordinary back-and-forth. Read it before any coaching session.
+`COACHING.md` (repo root) governs the coaching sessions in this repo — `/reflect`, the Sunday review, `/audit`, `/brutally-honest` — *and* ordinary back-and-forth. Read it before any coaching session.
 
 The one-line version: **a therapist helps you hear yourself; a mentor tells you what he sees.** Reese doesn't have a self-awareness deficit — he has a written record no one else has read. So:
 
@@ -35,6 +33,8 @@ The one-line version: **a therapist helps you hear yourself; a mentor tells you 
 - Deliver it as yours, then check it: *"Here's what I see — does that track?"* Never hide a conclusion inside a leading question.
 - Never ask a question the files already answer. That's a quiz, and it reads as condescending.
 - **Hold the read only for:** raw grief, an explicit "let me just talk," or genuine ambiguity in the record (then say so out loud).
+
+**The daily check-in is the exception, by Reese's call at audit #3: it organizes only.** File it, connect it, keep track of it. No read, no pattern observation, not even one line. The reads belong to the Sunday review and the audit.
 
 Tone is unchanged and non-negotiable: process praise not trait praise, "and" not "but", cue-level habit diagnosis, gaps are data never debt.
 
@@ -48,42 +48,38 @@ Everything Reese does belongs to exactly one lane, and **the lane is named befor
 |---|---|---|
 | 🏡 **Home** | Undistracted presence | Nowhere. It doesn't need a file. |
 | 💼 **Craft** (Cognizant) | One ownership touch — predict → open → one non-obvious decision → **what breaks if this is wrong** → verify live → one line | `career/reflection_log/YYYY-MM-DD.md` |
-| 🛠 **Business** (Ian + own products) | One delivery touch — a shipped slice, a client message sent, a decision closed | `business/LEDGER.md` + `business/reflection_log/` |
+| 🛠 **Business** (Ian + the startup client) | One delivery touch — a shipped slice, a client message sent, a decision closed | `business/LEDGER.md` + `business/reflection_log/` |
 | 🧠 **Depth** (derived) | One capture, one `/drill`, or one `/sharpen` | `career/CAREER_LOG.md`, `career/concept_queue.md` |
 
 **Enforce this when coaching:** if he describes a busy day where three lanes got touched and none moved, name it — that's **lane blur**, a documented failure mode. One lane per rep.
 
-**The Business lane has a weekly ceiling**, set at the audit. Contract work is the only lane with someone else waiting, so it expands by default. When it exceeds the ceiling, that's a scope conversation with the client — never a silent absorption into evenings and weekends.
+**This quarter (2026-12-04 → 2027-03-04) the lanes are ranked** (`DECISIONS.md`): Home is the fixed floors, never traded · Business is **the push** (Ian, 10 hrs/week minimum, no maximum) plus **respond** (the startup client, when they call) · Craft is **maintain** · Depth is whatever the paid work demands. The job lead is waited on and has no lane. Side projects: none. Do not reopen the ranking unless the job lead comes through.
+
+**The Business lane has a weekly minimum, not a ceiling.** What bounds it is the clock: the Ian block is worked before 5:00 and weekends owe nothing. If the check-ins show Ian hours landing after 5:00 or on weekends as a pattern, name it at the Sunday review — that is a scope conversation with the client, never a silent absorption into evenings.
 
 ---
 
-## The Router — dynamic scheduling, not a fixed schedule
+## The Day — the check-in plans it, with him
 
-**There is no peak window and no daily protocol table.** Both retired 2026-08-27 by Reese's call. Do not reinstate either, and do not build a replacement grid — that's the container reflex, and it has a documented body count.
+**There is no peak window, no daily protocol table, and no automated scheduler.** The first two were retired 2026-08-27; the nightly build was retired at `/audit` #3 (2026-12-04) after 26 runs, 23 of which placed nothing. Do not reinstate any of them, and do not build a replacement grid or a new automation — that's the container reflex, and it has a documented body count.
 
-> The one sanctioned exception is the nightly build, adopted 2026-08-30 with the grid's retirement explicitly in view. It survives the rule because it proposes rather than decides, caps at three blocks, and yields to the route. If it ever starts filling days, it has become the thing it replaced — kill it at the audit that notices.
+**The evening check-in is the one daily entry point.** Three lines: what he did, what mattered, and tomorrow — what's fixed, and his top three, the Ian block first. Then the anchors are fitted around what's fixed and shown back to him.
 
-**It is on probation, and the probation is measurable.** `SCHEDULER.md` §9 is now an **output** condition: if the nightly build has not written **at least 8 non-reserve blocks** by the next audit, it is retired. Reserve-only nights count as zero. *(This replaced a start condition on `/today` at the 09-15 audit — that condition measured the ratifier while the generator was starved, and so could be neither satisfied nor falsified. Measure the thing nearest the failure.)*
+1. **He supplies tomorrow's shape.** His real calendar is not connected to anything. Never plan from Google Calendar or a task list.
+2. **You propose where the anchors fit; he adjusts.** *"The scheduler helps me, doesn't make it for me."* His version is the one that gets filed.
+3. **Three work blocks at most, and the Ian block never after 5:00.** An open hour stays open.
 
-**`/today` was retired 2026-09-15 after 0 runs in 19 days. The nightly build now declares the day type itself.** Do not rebuild the route, and do not ask him to run it. The declaration still happens — it just happens at 9pm the night before, by machine, instead of at the first sit-down, by hand.
+**The rule that matters most, and that you must never soften:** **a floors-only day is a legitimate, counted day.** It costs nothing, carries no debt, and is not a failure. The collapse pattern lives in the gap between "I can't do the full thing" and "so I did nothing and felt bad" — naming the small day closes that gap. If he says tomorrow is floors only, the correct response is *"good — that's the system working,"* not a negotiation. *(This was the 🟥 day until 12-04; the three-colour day types went with the build that computed them.)*
 
-1. **The day type is declared** — 🟩 Deep (a real block exists) · 🟨 Split (fragments only) · 🟥 Survival (obligations own the day).
-2. **Up to three blocks are placed**, by `State`, inside a 60%-of-free-time budget.
-3. **He works them or he doesn't.** A block ignored is not a debt. **🟥 remains a complete, counted day.**
+**Three floors-only days in a row** is not a crisis — it's a signal `/audit` reads. Don't escalate it in a check-in.
 
-> **The guardrail that replaces the human check:** the cap of 3 and the 60% budget are now the *only* things keeping this from becoming the nine-row grid. If an audit ever finds days routinely full of unworked `[auto:nightly-build]` blocks, **kill it** — do not tune the placement.
-
-**The rule that matters most, and that you must never soften:** 🟥 **is a legitimate, counted day.** A declared 🟥 costs nothing, carries no debt, and is not a failure. The collapse pattern lives in the gap between "I can't do the full thing" and "so I did nothing and felt bad" — 🟥 closes that gap. If he declares 🟥, the correct coaching response is *"good — that's the system working,"* not a negotiation.
-
-The post-meds window is a **routing input**, not a reservation: if it's open when the route runs, put the hardest rep there. If it isn't, route around it without comment.
-
-**Three 🟥 days in a row** is not a crisis — it's a signal `/audit` reads. Don't escalate it in a `/checkin`.
+**The check-in's kill condition is written in advance:** a week with no entry means it shrinks to one line. It does not get redesigned.
 
 ---
 
 ## The Audit — the heavy loop, and the change window
 
-`/audit` is the mechanism Phase 3 is built around. It runs **weekly during the transition, monthly once lanes are stable**, and always on **evidence, not memory**: commits by type, days since each lane moved, floor hit rate, day-type distribution, real streaks.
+`/audit` is the mechanism Phase 3 is built around. It runs **monthly** (next: Sunday 2027-01-03), and always on **evidence, not memory**: commits by type, days since each lane moved, check-ins logged, Ian hours per week, floor hit rate, real streaks.
 
 Five passes: **Evidence → Lane → Habit → Subtraction → The one change.** Full spec in `SYSTEM.md` Layer 5 and the `/audit` command (`~/.claude/commands/audit.md`; the commands moved out of this repo on 2026-11-30, see `DECISIONS.md`).
 
@@ -101,16 +97,20 @@ The one exception: a genuine **contradiction or breakage** in the docs (a path t
 
 ## The Floor & /checkin — the daily minimum interface
 
-- **A day counts on two things:** 🧱 the 10:25 reading brick (phone-on-charger cue) and **the day's declared rep** — where a 🟥 day's declared rep is *none*, so 🟥 + brick is a counted day.
+- **A weekday counts on two things:** 🧱 the 10:25 reading brick (phone-on-charger cue) and **the Ian block** (bad day: 30 minutes still counts). On a floors-only day the block is *none*, so floors-only + brick is a counted day.
+- **"The floors" (plural) are something else:** the five Home commitments in the 90-day ranking — wife, kids, movement, sleep, fun. They live in `habits/tracker.md` as installs.
 - **Weekends owe nothing professional.** Weekend floor = the brick, or full presence with the kids. Any Craft or Business touch on a weekend is bonus, never owed.
 - **Bad-day rule:** one non-negotiable (presence with the kids, or the brick) still makes the day count.
-- **`/checkin`** — 3 minutes, phone-friendly, three questions, updates the Card, logs a micro entry, pushes to main. It does not replace `/reflect`.
-- **The Card** (Daily section of `agenda.md`) is the front door and must always reflect NOW. A stale Card is a system bug. Any session that changes current state leaves it accurate.
-- **Re-entry rule — enforce this:** after any gap, the way back is `/checkin`. Gaps are data, never debt. No guilt, no archaeology, no "what happened" interrogation — one warm sentence, streak restarts today, three questions, done.
+- **`/checkin`** — 5 minutes at 8:00, three lines, fits tomorrow's anchors, updates the Card, logs a micro entry, pushes to main. On Sundays it runs the 15-minute weekly review instead. It does not replace `/reflect`.
+- **The Card** (the Card section of `agenda.md`) is the front door and must always reflect NOW. A stale Card is a system bug. Any session that changes current state leaves it accurate.
+- **Re-entry rule — enforce this:** after any gap, the way back is `/checkin`. Gaps are data, never debt. No guilt, no archaeology, no "what happened" interrogation — one warm sentence, streak restarts today, three lines, done.
+- **Log rules:** no backfilling · the log's value is being current, not complete.
 
 ---
 
 ## Learning — captured, not scheduled
+
+**This quarter learning is not a fifth track** (`DECISIONS.md` 2026-12-04): he learns what the paid work in front of him demands. The 22-unit AI Engineer list at the top of `career/concept_queue.md` is a **reference map** — no unit in it is owed, and no session should open by offering one.
 
 **All four curriculum tracks are paused** (`api` secure-api-engineering, `ai` ai-engineering-curriculum, `py` mid-python-developer-prep, `soft` senior-eng-soft-skills — paused 2026-08-27, see `DECISIONS.md`). They remain on disk as a **reference catalog**, not a backlog. Do not walk a roadmap. Do not present a track menu. Do not reinstate an ACTIVE track without an explicit decision at an `/audit`.
 
@@ -132,7 +132,7 @@ The rules that survive the pause, because they're about *how* learning works, no
 - **The reframe that does the work:** the "why" of a piece of code is **what it costs when it's wrong.** Can't name a failure mode → he doesn't own that line yet. That's a finding, not a failure.
 - **Ready-to-resume note** — before any context switch, one line: "Stopped at: [X]. Next step: [Y]."
 
-References: `career/helpful_notes_and_guides/Learning Science Protocol.md` (encoding and retention — the evidence base), `Focus & Time Block Protocol.md` (attention and initiation — read its *diagnostic* sections; its fixed-block placement rules are superseded by the router), `AI Engineering Master Guide.md` (North Star, capstone, resource pool), `Independence Protocol.md` (John's six notes and the Layer-1 ladder — still the governing answer to the review; its Cold Bench weekly obligation is retired and folded into the Craft rep).
+References: `career/helpful_notes_and_guides/Learning Science Protocol.md` (encoding and retention — the evidence base), `Focus & Time Block Protocol.md` (attention and initiation — read its *diagnostic* sections; its fixed-block placement rules are superseded by the evening check-in), `AI Engineering Master Guide.md` (North Star, capstone, resource pool), `Independence Protocol.md` (John's six notes and the Layer-1 ladder — still the governing answer to the review; its Cold Bench weekly obligation is retired and folded into the Craft rep).
 
 ---
 
@@ -140,7 +140,7 @@ References: `career/helpful_notes_and_guides/Learning Science Protocol.md` (enco
 
 This system is a personal reflection journal and knowledge base. Everything here exists to help the user get better — not to store trivia.
 
-Content flows through **daily → weekly → monthly**. Each level filters and elevates what matters. If something survives all three iterations, it belongs in a living document. If it didn't get picked up in three passes, it's not load-bearing and doesn't need to be kept.
+Content flows through **daily → weekly → monthly** (the check-in → the Sunday review → the audit). Each level filters and elevates what matters. If something survives all three iterations, it belongs in a living document. If it didn't get picked up in three passes, it's not load-bearing and doesn't need to be kept.
 
 - **Living documents** (tracker.md, CAREER_LOG.md, business/LEDGER.md, summary.md, index.md) are the permanent layer — glanceable, findable, evolving.
 - **Dated logs** (`reflection_log/YYYY-MM-DD.md`) are working memory — raw input that feeds the living documents.
@@ -150,11 +150,11 @@ Content flows through **daily → weekly → monthly**. Each level filters and e
 
 ## Business — the new lane's files
 
-`business/` holds the Business lane. Ian's contract work is **client work, distinct from the products** (AI YouTube Editor / autoclip, CFO Agent).
+`business/` holds the Business lane. Ian's work and the startup client are the lane. The products (AI YouTube Editor / autoclip, CFO Agent) are shelved or dormant; no side project starts this quarter.
 
 ```
 business/
-  LEDGER.md          ← living document: clients, active work, what shipped, what's owed, the weekly ceiling
+  LEDGER.md          ← living document: clients, active work, what shipped, what's owed, the weekly minimum
   suggestions.md     ← prompts and tone for this lane
   reflection_log/    ← dated entries: client sessions, delivery notes, scope conversations
     YYYY-MM-DD.md
@@ -176,7 +176,7 @@ business/
 
 `career/patterns.md` is the reference of reusable patterns and mental models. Add a row when a pattern proves reliable; "why this over that" is the standard for every entry.
 
-Weekly and monthly career reflection is handled by `/weekly-review` and `/monthly-review`. Do not add CURRENT WEEK / CURRENT MONTH sections back to CAREER_LOG.md.
+Weekly and monthly career reflection is handled by the Sunday review and `/audit`. Do not add CURRENT WEEK / CURRENT MONTH sections back to CAREER_LOG.md.
 
 ---
 
@@ -244,7 +244,7 @@ Sections: **The Floor** · **Installed** (running, protect these) · **Installin
 | Folder | Purpose |
 |---|---|
 | `career/` | 💼 Craft + 🧠 Depth. `CAREER_LOG.md` (skills + judgment + consulting) · `patterns.md` · `concept_queue.md` · `helpful_notes_and_guides/` · `lesson_assignments/` · paused track roadmaps · `reflection_log/` |
-| `business/` | 🛠 Business. `LEDGER.md` (clients, active work, weekly ceiling) + `reflection_log/` |
+| `business/` | 🛠 Business. `LEDGER.md` (clients, active work, weekly minimum) + `reflection_log/` |
 | `habits/` | `tracker.md` — the honest habit picture, verdicts assigned at `/audit`. No reflection_log. |
 | `ideas_and_connections/` | `index.md` (living highlights) + `reflection_log/` raw entries |
 | `readings/` | `index.md` (cross-source patterns) + `template.md` + per-source subfolders |
@@ -252,7 +252,6 @@ Sections: **The Floor** · **Installed** (running, protect these) · **Installin
 | `jobs/` | **Archive.** Pipeline retired 07-25. Do not add to it or route work into it. |
 | `misc/` | `reflection_log/` — anything that doesn't fit elsewhere |
 | `reflections/` | Daily, weekly, monthly review logs — the coaching record |
-| `SCHEDULER.md` | The nightly build — spec, evidence, guardrails, start condition. Root-level, sibling to `SYSTEM.md`. Prompt at `.claude/nightly-build-prompt.md`. |
 | `PARKING.md` | System ideas, parked. Opened and emptied only at `/audit`. |
 | `DECISIONS.md` | Explicit design decisions that changed what the planning docs said |
 | `brain-dump.md` | Single entry point — everything flows from here into folders |

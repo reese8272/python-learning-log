@@ -17,7 +17,7 @@ Pointer file for the `/learn` skill (and its `drill` and `sharpen` modes). The m
 the skill; this file says how learning runs **in this repo** and where everything is kept. The
 queue, the ledger and the logs stay where they already are.
 
-**Resume point:** sharpen unit 1 of the AI Engineer list ("the model reads, code decides")
+**Resume point:** none owed. Since `/audit` #3 (2026-12-04) the AI Engineer list is a reference map: start from whatever paid work threw at him, and use the unit that covers it.
 
 ## How /learn behaves here
 
@@ -27,7 +27,7 @@ queue, the ledger and the logs stay where they already are.
 - **A bare `/learn` means `/learn new`** (`adhoc`, `work` and `just-in-time` mean the same). Ask what work threw at him: something he could not
   explain today. Teach that, researched live, tied to his own code, and logged in the on-demand
   ledger. If nothing surfaces, say so and run a drill instead.
-- **There is no peak window.** A session runs whenever the nightly build placed it or whenever he
+- **There is no peak window.** A session runs whenever he
   opens it.
 - **Order of value:** `sharpen` (defend cold) converts more than acquiring more; `drill` is the
   cheapest rep and the most neglected. When in doubt, drill.

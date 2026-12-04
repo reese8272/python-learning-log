@@ -1,21 +1,19 @@
 # Business Ledger — the 🛠 lane
 
-*Created 2026-08-27 with Phase 3. This is the scoreboard for the Business lane: client work (Ian) and own products (AI YouTube Editor / autoclip, CFO Agent). It is a **living document**, not a log — dated session notes go in `reflection_log/`.*
+*Created 2026-08-27 with Phase 3. This is the scoreboard for the Business lane: client work (Ian, and the startup client). The products (AI YouTube Editor / autoclip, CFO Agent) are shelved or dormant; no side project starts before 2027-03-04. It is a **living document**, not a log — dated session notes go in `reflection_log/`.*
 
 **The bar for a row here:** *someone else could tell whether this moved.* Update when work is **committed to, delivered, or renegotiated** — not on every touch.
 
 ---
 
-## The weekly ceiling
+## The weekly minimum
 
-*Set at each `/audit`. This exists because the Business lane is the only lane with someone else waiting, so it expands by default — that's **client-load creep**, a documented failure mode. Above the ceiling is a **scope conversation with the client**, never a silent absorption into evenings and weekends.*
+*Set at `/audit` #3 (2026-12-04), replacing the weekly ceiling. The ceiling existed because this is the only lane with someone else waiting, so it expands by default — **client-load creep**, a documented failure mode. That risk has not gone away; what guards it has changed.*
 
-| Set on | Ceiling | Actual | Note |
+| Set on | The number | The boundary | Note |
 |---|---|---|---|
-| 2026-08-27 | *not set* | — | Superseded — the first `/audit` set it below. |
-| **2026-09-08** (`/audit` #1) | **8 hrs/week** | **0** (lane dark since creation) | Reese's number. Deliberately conservative — three lanes live and this one has never recorded a rep. Above 8 is a **scope conversation with Ian**, never a silent absorption into evenings and weekends. Raise it at an audit if the work genuinely outgrows it. |
-
-> **2026-12-04 — the 8 above is contradicted, not yet replaced.** The 90-day decision (`DECISIONS.md` 2026-12-04) makes Ian's work the push at **10 hrs/week: 2 hrs a day, Mon–Fri, block #1, before 5:00. Weekend hours are a bonus, never owed.** A ceiling is set at an audit, so this table is unchanged until `/audit` #3 resolves it. **Reese's call, same day: 10 is a minimum, and there is no maximum.** The boundary on the push is the clock, not an hour count — it is worked before 5:00, and weekends owe nothing. Audit #3 cuts this table and the ceiling rule with it.
+| 2026-09-08 (`/audit` #1) | ~~8 hrs/week ceiling~~ | An hour cap | Retired 2026-12-04. It capped a lane that had never recorded a rep. |
+| **2026-12-04** (`/audit` #3) | **10 hrs/week minimum. No maximum.** | **The clock:** 2 hrs a day, Mon–Fri, block #1, **before 5:00**. Weekend hours are a bonus, never owed. Bad day: 30 minutes still counts. | Reese's number, for the 90 days to 2027-03-04. **Ian hours landing after 5:00 or eating a weekend is the signal** — that is a scope conversation with Ian, never a silent absorption into evenings. Counted at each Sunday review from the week's check-ins. |
 
 ---
 
@@ -31,7 +29,8 @@ If anything in **Owed** below has been outstanding more than 48 hours, every ses
 
 | Client | Relationship | Status | Since |
 |---|---|---|---|
-| **Ian** | Recurring contract work — separate from the products. Distinct paid work, not the Editor thread. | 🟢 Active — feeding work as of 08-27 | ~2026-08-04 (first logged) |
+| **Ian** | Recurring contract work. **The push:** this work *is* the business, and Ian is one of the five or six clients wanted. | 🟢 Active — 10 hrs/week minimum from 2026-12-07 | ~2026-08-04 (first logged) |
+| **The startup client (D.)** | **Respond mode.** Top priority when they call; zero planning time otherwise. | 🟡 On call — nothing scheduled | Row added 2026-12-04 at `/audit` #3 (work shipped earlier in the autumn was never logged here) |
 
 ## Products (own IP)
 
@@ -47,7 +46,8 @@ If anything in **Owed** below has been outstanding more than 48 hours, every ses
 
 | # | Client / product | The work | Committed | Due | Status |
 |---|---|---|---|---|---|
-| 1 | Ian | *(still needs filling — what's actually in flight, one line each)* | **2026-12-04:** 10 hrs/week for 90 days (to 03-04) | First block **Mon 2026-12-07** | 🔴 **Still blank as of 2026-12-04**, and the Notion task that was meant to fill it (dated 09-16) is dead — Notion is no longer in use. What changed: the 90-day decision makes this lane **the push**, so the work is real even though this row can't name it yet. **Fill it at Monday's first block or at `/audit` #3, whichever comes first.** Generic wording only — this repo is public. |
+| 1 | Ian | *(still needs filling — what's actually in flight, one line each)* | **2026-12-04:** 10 hrs/week for 90 days (to 03-04) | First block **Mon 2026-12-07** | 🔴 **Still blank as of 2026-12-04.** The 90-day decision makes this lane **the push**, so the work is real even though this row can't name it yet. **Fill it at Monday's first block (12-07).** Generic wording only — this repo is public. |
+| 2 | The startup client (D.) | *(respond mode — nothing planned by design)* | — | When they call | 🟡 A row appears here only when a call turns into committed work. |
 
 ---
 

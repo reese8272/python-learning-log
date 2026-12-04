@@ -4,13 +4,84 @@ A log of explicit design decisions that change or deviate from what the planning
 
 ---
 
+## 2026-12-04 — `/audit` #3: the nightly build is retired, the check-in becomes the one daily entry point, and the system gets smaller
+
+*Run the same day as the 90-day decision below, 73 days after it was due. Its agenda was section 7 of `misc/reflection_log/2026-12-04.md`.*
+
+### The evidence it ran on
+
+| Metric | Count |
+|---|---|
+| Days since audit #2 | 80 |
+| Nightly-build runs after audit #2 | 26 (last on 10-23) |
+| Non-reserve blocks written | 9, on three nights — the same three tasks placed three times |
+| Reserve-only runs | 23 of 26, the last 19 in a row |
+| Check-ins, reflections, drills logged | 0 |
+| Commits by type | system 3 · craft 0 · business 0 · learn 0 · sharpen 0 · drill 0 (plus two decision commits on audit day) |
+| Days since each lane's last logged rep | Craft 129 · Business never · Depth 108 |
+| Owed messages | 0 (the one open row was closed earlier the same day) |
+| `PARKING.md` lines | 10 |
+
+Source: `git log` since 2026-09-15, and a count of the build's tagged events on the calendar it wrote to.
+
+### Lane verdicts
+
+| Lane | Verdict | Evidence |
+|---|---|---|
+| 🏡 Home | **Good, with leaks** (Reese's read) | The phone and work bleed into 5:00–8:00. Answers the question audit #2 left open. |
+| 💼 Craft | **Dark, by choice** | Last logged rep 07-28. Ranked "maintain" for the quarter. |
+| 🛠 Business | **Moving in life, dark in the log** | Client work shipped in the window and none of it was recorded. First logged block: 12-07. |
+| 🧠 Depth | **Dark, by choice** | Last `/drill` 08-18. Not a fifth track this quarter. |
+
+### Decision 1 — Seven subtractions
+
+1. **The nightly build, `SCHEDULER.md` and `.claude/nightly-build-prompt.md`.** It met its output condition on paper (9 blocks against a bar of 8) and still failed: nine blocks were three tasks re-placed as overdue, and 23 of 26 runs placed nothing. The reason it could never have worked came from Reese during the audit: **the calendar it read is not his real one.** The guardrail in the old `CLAUDE.md` said to kill it rather than tune it; this does that.
+2. **Notion as an input**, everywhere it was referenced. It is no longer used.
+3. **The 🟩 / 🟨 / 🟥 day types as machinery.** They were computed by the build. The rule that mattered — a small day named in advance is a complete, counted day — survives as the **floors-only day**.
+4. **The Business weekly ceiling (8 hrs).** Replaced by a **10 hrs/week minimum with no maximum**. The guard against client-load creep moves from an hour cap to the clock: the Ian block is worked before 5:00 and weekends owe nothing.
+5. **`/weekly-review` and `/monthly-review`.** Last run 07-27 and April. The Sunday check-in and the monthly audit replace them. The command files were moved to an archive folder at the Claude root, not deleted.
+6. **Four never-installed habits:** morning shake, night-before setup, daily tidying, end-of-day gratitude. Three audits without a physical install. Not failed; never tried.
+7. **Dead text in `agenda.md`:** the August Weekly and Monthly blocks, the last `/today` references, and the shelved Editor's scoping section (the retirement note in `misc/reflection_log/2026-09-08.md` and git history keep the record).
+
+Still to do by hand, outside the repo: delete the nightly-build and Morning AI Brief scheduled tasks. Both are switched off; they are listed on the Card as outstanding until Reese removes them.
+
+### Decision 2 — The one addition: the evening check-in, rewritten
+
+`/checkin` is now the single daily entry point. Three lines — what I did, what mattered, tomorrow (what's fixed, and the top three, the Ian block first). The command then fits the anchors around what he said is fixed and shows the day back; he adjusts it and that version is filed. On Sundays it runs a 15-minute weekly review instead (ranking still right · Ian hours of the 10 · did the week's principle graduate · Monday's top three).
+
+- **Why this and not a rebuilt scheduler:** his words — *"The scheduler helps me, doesn't make it for me."* His real calendar is not connected to anything, so the only reliable source for tomorrow's shape is him saying it. Rewriting the 265-line spec to read a check-in would also have broken the audit's sizing rule (one sitting).
+- **Posture:** the daily check-in organizes only — no read, not even the one-line read the old command allowed. `COACHING.md` is scoped to match. The Sunday review carries one read; the audit carries the rest.
+- **Limits carried over:** three work blocks at most; the Ian block never after 5:00.
+- **Kill condition, written in advance:** a week with no entry shrinks it to one line. It is not redesigned.
+
+### Decision 3 — The floor, the habits, and what was ratified
+
+- **The Floor stays two items: the brick + the Ian block** (bad day: 30 minutes of Ian counts). The five "floors" of the 90-day ranking are recorded separately in `habits/tracker.md`.
+- **Installing (3):** the brick (10:25 alarm confirmed set, after two audits unanswered) · the walking pad (promoted from Not installed) · the weekly principle card (taped 12-04). **Not installed (1):** the phone drawer, deliberately scheduled for the week of 12-14.
+- **Layer 0 of `SYSTEM.md`** carries the 90-day ranking and the five roles, in place of the "two engines" route.
+- **The startup client** has a row in `business/LEDGER.md`. The job lead has no lane.
+- **Ratified:** the 2026-11-30 command move. **Kept, demoted:** the 2026-11-13 AI Engineer list stays in `career/concept_queue.md` as a reference map; no unit is owed.
+- **Parked again (audit 1 of 3):** the new `summary.md` / template layout. The Carnegie summary already has its focus and principles at the top; the template waits for a second book.
+
+### Did the system get smaller?
+
+Yes. Two files deleted (394 lines), two commands archived, `agenda.md` cut from 217 lines to 150, five tracker rows retired, and nothing in the daily loop depends on an automation, a task list or a second calendar any more. One command was rewritten. If audit #4 finds the check-in unused, the kill condition above applies before any new design does.
+
+### Next audit: **Sunday 2027-01-03** (#4, monthly cadence)
+
+It reads: check-ins logged out of days elapsed, Ian hours per week against the 10, brick nights, and whether the Ian hours stayed before 5:00 and off the weekend.
+
+**Date:** 2026-12-04
+
+---
+
 ## 2026-12-04 — The 90-day decision: floors, one push (Ian), and everything else ranked below it
 
 *A priorities decision, made by Reese in a planning session and routed in from a brain dump. It is not a system change: no rule, command, template or tracker was edited. Everything it implies for the system is listed at the bottom and waits for `/audit` #3.*
 
 **What changed or was decided**
 
-For 90 days, 2026-12-04 → 2026-03-04, everything is in exactly one of five modes:
+For 90 days, 2026-12-04 → 2027-03-04, everything is in exactly one of five modes:
 
 | Mode | What | Lane | The rule |
 |---|---|---|---|

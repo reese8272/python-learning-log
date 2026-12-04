@@ -23,6 +23,8 @@ Work top-down. Higher bars before lower unless a real project need jumps the lin
 
 ## 🎯 The AI Engineer list — top of the queue (seeded 2026-11-13)
 
+> **Kept at `/audit` #3 (2026-12-04) as a reference map, not a queue to walk.** For the 90 days to 2027-03-04 learning is not a fifth track: no unit here is owed and there is no "first rep." When paid work throws up something he can't explain, the unit that covers it is where to start. The re-rank trigger (the job lead coming through) is the one thing that would change this.
+
 *Twenty-two units in four passes. Seeded from three things: AI features shipped for a client (the code exists; the defense doesn't), an AI Engineer interview where two questions about how models are trained and measured went unanswered, and a check against what 2026 AI Engineer postings ask for. Ordered by one test: **does this rep pay off both in the client work and in an outside interview?***
 
 **How a unit runs — the existing rules, nothing new:**

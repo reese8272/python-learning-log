@@ -12,7 +12,7 @@ Doesn't matter what it is — a random idea, something you want to read, a caree
 ---
 
 ## Before a course session
-**→ `/today` sets the day; there is no separate pre-session ritual.**
+**→ The evening `/checkin` plans the next day; there is no separate pre-session ritual.**
 
 > ⚠️ **Repaired 2026-09-08.** This section used to route to **`/session-start`**, which was **retired at `/audit` #1** — its first question was *"Is this your peak window?"*, and the peak window was retired 2026-08-27. All four curriculum tracks are also paused, so it had no live caller. The command no longer exists; don't go looking for it.
 
@@ -20,7 +20,7 @@ Doesn't matter what it is — a random idea, something you want to read, a caree
 
 - **The build rule.** Don't advance to the next lesson until something from the last one exists in your own project — five lines counts. *(Now stated as "build before you bank" in `CLAUDE.md`.)*
 - **The ready-to-resume note.** Before any context switch, one line: *"Stopped at: [X]. Next step: [Y]."* This is what makes the next session cost nothing to restart.
-- **Energy honesty.** If it's not there, run `/drill` instead of forcing acquisition. That's a routing call, not a failure — and it's the call `/today` exists to make.
+- **Energy honesty.** If it's not there, run `/drill` instead of forcing acquisition. That's a routing call, not a failure — and it's the call the evening check-in exists to make.
 
 ---
 
@@ -53,14 +53,14 @@ Run this whenever the day feels worth processing. Ideally evening, but timing is
 ---
 
 ## End of the week (Sunday)
-**→ `/weekly-review`**
+**→ the Sunday review (`/checkin` on a Sunday)**
 
 Three questions: what did you actually finish learning this week, what's the one learning goal for next week, what got in the way. Also scans your CAREER_LOG for skills with stale Last Reviewed dates and flags them as your next drill targets. Takes 15 minutes.
 
 ---
 
 ## End of the month
-**→ `/monthly-review`**
+**→ `/audit`**
 
 Highest altitude view. Are you moving toward the right things? What shifted in the career picture? What habits locked in, what dropped? This is when the living documents — CAREER_LOG, habits tracker, readings index — get meaningfully updated based on everything that accumulated across the month.
 
@@ -85,11 +85,11 @@ Only when something genuinely shifted — not on every session. If a "why THIS o
 | Trigger | Tool |
 |---|---|
 | Anything on your mind | `brain-dump.md` |
-| Setting the day | `/today` |
+| Planning tomorrow | `/checkin` (evening) |
 | Non-peak downtime | `/drill` |
 | Processing the day | `/reflect` |
-| End of week | `/weekly-review` |
-| End of month | `/monthly-review` |
+| End of week | `/checkin` on Sunday (the 15-minute review) |
+| End of month | `/audit` |
 | Starting a new course or book | New folder + template |
 | Something genuinely clicked | `CAREER_LOG.md` |
 

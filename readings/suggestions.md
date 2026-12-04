@@ -10,7 +10,7 @@ Each book gets its own folder. Dated entries capture raw notes as you read. `sum
 
 **ADHD session check-in** — ask these at the start of every course session:
 
-- Did this session land in the peak window, or was it salvaged time?
+- Was this the 10:25 brick, or time found somewhere else in the day?
 - What's the paired project? Did today's content feed it?
 - What was the ready-to-resume note from last session — did you pick up from it?
 - Did the build-before-next-lesson rule get satisfied before this session started?

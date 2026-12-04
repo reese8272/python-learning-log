@@ -6,6 +6,27 @@
 
 ---
 
+## 🎯 Practice — one principle a week *(started 2026-12-04)*
+
+**This week's focus — Smile.**
+> If I see someone — my wife, the kids, anyone — then I smile first, before I say anything.
+
+*Notecard on the edge of the monitor, where I'll see it on the way out of work mode.*
+
+**Principles so far** — a checkmark when one graduates (I do it without needing the card):
+
+- [ ] Smile first *(this week)*
+- [ ] Ask "what can we do better?" instead of criticizing *(Ch 1)*
+- [ ] Give one specific, sincere appreciation *(Ch 2)*
+- [ ] Before reacting, ask what they want *(Ch 3)*
+- [ ] Ask about their thing, then follow up later *(Section 2, Ch 1)*
+
+**How it runs:** read at one pace, practice at another — nothing blocks. One principle a week, as an if-then on a physical card placed where it happens. It runs another week if it hasn't graduated; that's normal. Choose the next one by role (which helps most as a husband or father this week?), not by what's newest. Keep a nugget only if it serves this quarter's push or one of the floors.
+
+*Everything below this line is the archive.*
+
+---
+
 ## What kind of book is this
 
 A practical guide to human relationships — less about manipulation, more about genuinely understanding people. The core insight is that most conflict and friction in life comes from people being too focused on their own perspective to ever really see anyone else's. Carnegie is old-school in voice but the principles are timeless. The value is in applying it in real time, not just reading it.
@@ -58,23 +79,6 @@ A practical guide to human relationships — less about manipulation, more about
 ---
 
 ## Connections & Application
-
-### 🎯 Practice — one principle a week *(started 2026-12-04)*
-
-**This week's focus — Smile.**
-> If I see someone — my wife, the kids, anyone — then I smile first, before I say anything.
-
-*Notecard on the edge of the monitor, where I'll see it on the way out of work mode.*
-
-**Principles so far** — a checkmark when one graduates (I do it without needing the card):
-
-- [ ] Smile first *(this week)*
-- [ ] Ask "what can we do better?" instead of criticizing *(Ch 1)*
-- [ ] Give one specific, sincere appreciation *(Ch 2)*
-- [ ] Before reacting, ask what they want *(Ch 3)*
-- [ ] Ask about their thing, then follow up later *(Section 2, Ch 1)*
-
-**How it runs:** read at one pace, practice at another — nothing blocks. One principle a week, as an if-then on a physical card placed where it happens. It runs another week if it hasn't graduated; that's normal. Choose the next one by role (which helps most as a husband or father this week?), not by what's newest. Keep a nugget only if it serves this quarter's push or one of the floors.
 
 **Parenting is the live lab for this book.** Ch 3 was applied the same day it was read and it worked. The principles here are easiest to see with kids because the power dynamic is so obvious — they can't push back the way adults can, so if something isn't working, it's almost always because you're operating from your own perspective instead of theirs.
 
