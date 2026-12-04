@@ -38,7 +38,7 @@ The one-stop shop for current goals and intentions across all time horizons. The
 > | Mode | What | Lane | The rule |
 > |---|---|---|---|
 > | **Floors** | Wife, kids, movement, sleep, fun | 🏡 Home | On the calendar before work. Never traded. |
-> | **Push** | Ian's work, which *is* the business | 🛠 Business | 10 hrs/week — 2 hrs a day, Mon–Fri, block #1, before 5:00. |
+> | **Push** | Ian's work, which *is* the business | 🛠 Business | **10 hrs/week minimum, no max** — 2 hrs a day, Mon–Fri, block #1, before 5:00. |
 > | **Maintain** | Cognizant | 💼 Craft | 4–6 hrs/day, deliverables hit. Right now: a small POC. |
 > | **Respond** | The startup client (D.) | 🛠 Business | Top priority when they call. Zero planning time otherwise. |
 > | **Wait** | The job lead (K.) | none | One follow-up date, then off my mind. |
@@ -66,7 +66,7 @@ The one-stop shop for current goals and intentions across all time horizons. The
 |---|---|---|---|
 | 🏡 **Home** | **Floors** — never traded | Undistracted presence | Wife and kids own 5:00–8:00 and the evening after it. **Two things open:** a one-on-one slot per kid (simplest: one kid per weeknight, 15 minutes, their choice), and asking your wife what "showing up" looks like to her. |
 | 💼 **Craft** — Cognizant | **Maintain** — 4–6 hrs/day, deliverables hit | Predict a file → open it → one non-obvious decision → **what breaks if this is wrong** → verify live → one line logged | Not the push this quarter. Current work: a small POC. Last logged rep 07-28; nothing is owed for the gap. |
-| 🛠 **Business** — Ian · the startup client (D.) | **Push** (Ian, 10 hrs/wk) · **Respond** (D., when they call) | One delivery touch: a shipped slice, a client message sent, a decision closed | **First Ian block: Monday 12-07.** `LEDGER.md` still can't name the work — Ian's row is blank and D. has no row. The ledger's 8 hrs/wk ceiling contradicts the 10-hour push; audit #3 resolves it. |
+| 🛠 **Business** — Ian · the startup client (D.) | **Push** (Ian, 10 hrs/wk minimum) · **Respond** (D., when they call) | One delivery touch: a shipped slice, a client message sent, a decision closed | **First Ian block: Monday 12-07.** `LEDGER.md` still can't name the work — Ian's row is blank and D. has no row. The 10 is a minimum with no max (12-04); the boundary is 5:00 and the weekend, and the ledger's old 8 hrs/wk ceiling gets cut at audit #3. |
 | 🧠 **Depth** — derived | **Not a fifth track** — learn what the paid work demands | One capture, one `/drill`, or one `/sharpen` | Last `/drill` 08-18. The queue was re-seeded 11-13 (22 units) and is waiting on ratification at audit #3. |
 
 *No lane: **the job lead (K.).** Last called Mon 11-30. Follow up **Fri 12-11**, then every two weeks. It stays out of the daily plan.*
@@ -75,14 +75,13 @@ The one-stop shop for current goals and intentions across all time horizons. The
 
 ### ⚠️ Outstanding, oldest first
 
-**1. 📨 The Editor shelf message — owed since 08-10, or sent and never recorded.**
-That is 116 days if it never went out. It lived as a Notion task and Notion is gone, so the log can't tell. **Confirm it was sent, or close the row — one line either way.** (`business/LEDGER.md` → Owed.)
-
-**2. 🔍 `/audit` #3 — due 09-22.**
+**1. 🔍 `/audit` #3 — due 09-22.**
 This week, one sitting, with `misc/reflection_log/2026-12-04.md` §7 as the agenda. **Cut before adding.** Six cuts are already named; one addition is nominated (the evening check-in feeds the build).
 
-**3. 🛠 Ian's ledger row is still blank.**
+**2. 🛠 Ian's ledger row is still blank.**
 Blank across two audits. What's actually in flight, one line each — at Monday's first block or at the audit, whichever comes first.
+
+*Closed 12-04: the Editor shelf message. Nothing is owed to anyone.*
 
 ---
 
@@ -113,7 +112,7 @@ Blank across two audits. What's actually in flight, one line each — at Monday'
 The number behind this rule: **28 system/card commits against 17 learn, 2 sharpen, 2 drill since 06-01.** System-tinkering is the most sophisticated procrastination available here, because from the inside it is indistinguishable from progress. *(This rewrite is itself a system change — it's legitimate because the life it describes actually changed, and because it **subtracted** far more than it added. The next one waits for an audit.)*
 
 **Last `/audit`: 2026-09-15** (#2) — route retired, build declares, §9 replaced with an output condition, 4 cuts, 1 addition, study given a pipe.
-**Next `/audit`: #3 — overdue since 2026-09-22. This week, one sitting.** Agenda: `misc/reflection_log/2026-12-04.md` §7, plus nine lines in `PARKING.md`. It still owes two things from audit #2: the open Home question, and the build's ≥8-block condition (0 of 8 on 09-15, unchecked since, build paused 10-23).
+**Next `/audit`: #3 — overdue since 2026-09-22. This week, one sitting.** Agenda: `misc/reflection_log/2026-12-04.md` §7, plus ten lines in `PARKING.md`. It still owes two things from audit #2: the open Home question, and the build's ≥8-block condition (0 of 8 on 09-15, unchecked since, build paused 10-23).
 
 *A note on how audit #1 came about, kept honest: the nightly build was **built on 08-30 outside the Change Window** and ratified retroactively here. That's a real exception, it's recorded in `DECISIONS.md`, and the rule stands unchanged for everything else.*
 
@@ -154,7 +153,7 @@ The number behind this rule: **28 system/card commits against 17 learn, 2 sharpe
 >
 > **This section stays as the scoping record, not as a live commitment.** The spine, the acceptance test, and the cut list below are good work and they survive intact — if this ever comes back it comes back with the 08-04 scoping done. The conditions for that are written in the retirement note: a *moving* Business lane, someone actually waiting, and an `/audit` — never a motivated night.
 >
-> 📨 **Still open: the shelf message to the lead, 29 days owed.** Shelving without telling them would be the silent abandonment this rule exists to prevent.
+> 📨 **The shelf message to the lead: closed 2026-12-04, Reese's call** — no longer a concern. (`business/LEDGER.md` → Owed.)
 
 *The most time-sensitive, highest-upside thing in the system — and until 08-04 it existed nowhere in it, running entirely in his head while the Card tracked worksheet fixes. This section outranks the Weekly and Monthly blocks below until it ships. **As of 08-13 it is also the only thing in the system with a real external date on it.***
 

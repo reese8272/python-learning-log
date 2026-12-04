@@ -30,7 +30,7 @@ This costs one line to obey. It removes the only mechanism by which this system 
 
 2026-09-15 — **Raise the 3-block cap.** (Asked for at audit #2 — "a very very efficient schedule." **Parked, audit 1 of 3.** The cap is the Dalton & Spiller result and the nine-row Daily Protocol is the local body count: built 07-25, dark by 07-29. Revisit only after a full period where three blocks a day were actually worked.)
 
-*The seven lines below came out of the 2026-12-04 planning session. Detail, the cut list and the install order: `misc/reflection_log/2026-12-04.md` §7. Audit #3 adds at most one of them, after cutting.*
+*The eight lines below came out of the 2026-12-04 planning session. Detail, the cut list and the install order: `misc/reflection_log/2026-12-04.md` §7. Audit #3 adds at most one of them, after cutting.*
 
 2026-12-04 — **The evening check-in becomes the nightly build's input, replacing Notion.** He writes tomorrow's top three; the build places them. (Notion is no longer used, so the build has had no input since it was paused 10-23. This is the session's nominated one addition.)
 
@@ -45,6 +45,8 @@ This costs one line to obey. It removes the only mechanism by which this system 
 2026-12-04 — **Lanes: the startup client (D.) gets a second row in the Business lane and in `LEDGER.md`; the job lead gets no lane, only a follow-up date.** (Client work shipped since September sits in no lane.)
 
 2026-12-04 — **New order for every `summary.md` and for `readings/template.md`: this week's focus (one if-then line), principles list, chapter breakdowns, Connections & Application, Honest Takeaways, Entry log.** (He only ever looks at the first two; everything below is archive.)
+
+2026-12-04 — **Cut the Business weekly ceiling as a rule** — the table in `LEDGER.md`, the paragraph in `CLAUDE.md`, the client-load-creep guard in `SYSTEM.md` — and replace it with a 10 hrs/week minimum bounded by the 5:00 stop and the weekend. (His call on 12-04: "10 hour minimum, no max." The decision is made and logged; only the doc edits wait.)
 
 ---
 

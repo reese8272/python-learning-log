@@ -41,6 +41,11 @@ For 90 days, 2026-12-04 → 2026-03-04, everything is in exactly one of five mod
 - Reese's planning session, 2026-12-04. Full record: `misc/reflection_log/2026-12-04.md`. Ian detail: `business/reflection_log/2026-12-04.md`.
 - Repo state at the time: Card frozen at 2026-09-15 (80 days), audit #3 overdue since 09-22, nightly build paused since 10-23, Ian's ledger row blank across two audits.
 
+**Two follow-up calls, same day**
+
+- **The 10 hours is a minimum, and there is no maximum.** This reverses the Business weekly ceiling (set 2026-09-08 at 8 hrs/week as a guard against client-load creep). What bounds the push now is the clock rather than an hour count: the Ian block is worked before 5:00 and weekends owe nothing. The ceiling table in `business/LEDGER.md` and the ceiling rule in `CLAUDE.md` / `SYSTEM.md` are left as they are and are cut at audit #3 (`PARKING.md`).
+- **The Editor shelf message is closed.** Owed since 08-10 and named at two audits; closed as no longer a concern, without confirming whether it was ever sent. The Editor stays shelved.
+
 **Waiting for `/audit` #3 — not done here**
 
 Roles into `SYSTEM.md` Layer 0 · the floors into `habits/tracker.md` · the evening check-in as the daily entry point and the nightly build's input (replacing Notion) · check-in posture · the 8-hour ceiling · a ledger row for the startup client · the `summary.md` layout. One line each in `PARKING.md`; the full agenda is section 7 of the dated entry.
