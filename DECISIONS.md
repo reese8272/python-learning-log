@@ -43,7 +43,7 @@ Source: `git log` since 2026-09-15, and a count of the build's tagged events on 
 6. **Four never-installed habits:** morning shake, night-before setup, daily tidying, end-of-day gratitude. Three audits without a physical install. Not failed; never tried.
 7. **Dead text in `agenda.md`:** the August Weekly and Monthly blocks, the last `/today` references, and the shelved Editor's scoping section (the retirement note in `misc/reflection_log/2026-09-08.md` and git history keep the record).
 
-Still to do by hand, outside the repo: delete the nightly-build and Morning AI Brief scheduled tasks. Both are switched off; they are listed on the Card as outstanding until Reese removes them.
+Outside the repo: the nightly-build and Morning AI Brief scheduled tasks no longer exist. Reese had already deleted both before the audit (confirmed 2026-12-04).
 
 ### Decision 2 — The one addition: the evening check-in, rewritten
 

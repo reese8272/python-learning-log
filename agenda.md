@@ -83,9 +83,7 @@ Current state, in one place. The **Card** below is the front door of the whole s
 
 ### ⚠️ Outstanding
 
-**1. 🗑 Two scheduled tasks to delete by hand.** The nightly build and the Morning AI Brief both still exist where they were scheduled, switched off. The audit retired them in the docs; deleting the tasks themselves is two clicks each.
-
-**2. 🛠 Ian's ledger row is still blank.** What's actually in flight, one line each — at Monday's first block.
+**1. 🛠 Ian's ledger row is still blank.** What's actually in flight, one line each — at Monday's first block.
 
 *The Ian block goes on my own calendar by hand, as needed (my call, 12-04). Nothing places it for me.*
 
