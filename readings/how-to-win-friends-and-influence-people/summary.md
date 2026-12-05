@@ -20,6 +20,11 @@
 - [ ] Give one specific, sincere appreciation *(Ch 2)*
 - [ ] Before reacting, ask what they want *(Ch 3)*
 - [ ] Ask about their thing, then follow up later *(Section 2, Ch 1)*
+- [ ] Remember and use the person's name *(Section 2, Ch 3)*
+- [ ] Listen, and encourage them to talk about themselves *(Section 2, Ch 4)*
+- [ ] Talk in terms of the other person's interests *(Section 2, Ch 5)*
+
+*Smile, day 1 (12-04): had the card with me all day, and it really helped.*
 
 **How it runs:** read at one pace, practice at another — nothing blocks. One principle a week, as an if-then on a physical card placed where it happens. It runs another week if it hasn't graduated; that's normal. Choose the next one by role (which helps most as a husband or father this week?), not by what's newest. Keep a nugget only if it serves this quarter's push or one of the floors.
 
@@ -110,6 +115,67 @@ A practical guide to human relationships — less about manipulation, more about
 
 ---
 
+### Section 2, Ch 2 — A Simple Way to Make a Good First Impression
+
+**Main Idea:** A sincere smile tells someone you are glad to see them, and it carries more than words do. It works because action and feeling go together, and because happiness depends on inward conditions, not outward ones.
+
+- Smiling makes it seem like you are glad to see them, and makes them feel special
+- It must be sincere; people notice when it's not
+- People who smile tend to manage, teach and sell more effectively, and to raise happier children
+- There's far more information in a smile than in a frown, which is why encouragement teaches better than punishment
+- A smile is felt even when it isn't seen, say over the phone
+- People rarely succeed unless they are having fun while doing it
+- Action seems to follow feeling, but really they go together
+- **Happiness doesn't depend on outward conditions; it depends on inward conditions** *(this one hit hard)*
+- "There is nothing either good or bad, but thinking makes it so"
+- Do not waste a minute thinking about your enemies. Thought is supreme
+- **Principle: Smile.**
+
+> **Connection:** This is the first weekly principle (started 12-04). Day 1 with the notecard: had it with me all day, and it really helped.
+
+---
+
+### Section 2, Ch 3 — If You Don't Do This, You Are Headed for Trouble
+
+**Main Idea:** Remembering and using someone's name gives that person importance. It is a small act that creates a closer and more sincere connection, in personal life and in business.
+
+- Remembering a name gives that person importance and makes them feel special
+- It's almost like a kind of magic: a closer connection, a sort of sincerity
+- It helps with personal connections and business connections alike
+- **Principle: Remember that a person's name is, to that person, the sweetest and most important sound in any language.**
+
+> **Connection:** Same thread as Ch 2 of Section 1 (appreciation): the point is that the other person feels important, and it only works when it's sincere.
+
+---
+
+### Section 2, Ch 4 — An Easy Way to Become a Good Conversationalist
+
+**Main Idea:** Being a good conversationalist is mostly listening. Give people real attention and let them talk; their own story matters more to them than anything you could say.
+
+- Instead of an absent-minded response, genuinely listen to what they are trying to tell you
+- Start the conversation with the sole interest being what they enjoy
+- People change dramatically if you simply let them talk
+- Patience. Let them vent
+- Their story is 100x more important to them than anything else
+- Attentiveness and active listening bring the most reward
+- **Principle: Be a good listener. Encourage others to talk about themselves.**
+
+> **Connection:** Builds on Section 2, Ch 1 (genuine interest), which was tested live on 04-09 by asking and then listening.
+
+---
+
+### Section 2, Ch 5 — How to Interest People
+
+**Main Idea:** The principle is as simple as it sounds: it's easier to connect with people when they are talking about their own interests.
+
+- A short chapter with one point
+- Connection comes easier when the subject is the thing they care about
+- **Principle: Talk in terms of the other person's interests.**
+
+> **Connection:** The speaking half of Ch 4's listening half. Both start from what the other person enjoys.
+
+---
+
 ## Honest Takeaways
 
 *(Still in progress — will complete when finished.)*
@@ -123,4 +189,4 @@ The ideas are deceptively simple. The work is in the daily application — catch
 - [2026-04-01](reflection_log/2026-04-01.md) — Chapters 1, 2, 3 notes
 - [2026-04-08](reflection_log/2026-04-08.md) — Section 2, Ch 1: Do This and You'll Be Welcome Anywhere
 - [2026-04-09](reflection_log/2026-04-09.md) — Applied Section 2, Ch 1 in real time with Hunter; feedback loop confirmed
-- [2026-12-04](reflection_log/2026-12-04.md) — The book becomes a weekly practice: one principle a week on a notecard. First focus: Smile
+- [2026-12-04](reflection_log/2026-12-04.md) — The book becomes a weekly practice: one principle a week on a notecard. First focus: Smile. Same file, added at the evening check-in: Section 2, Ch 2–5 notes (Smile, names, listening, their interests)

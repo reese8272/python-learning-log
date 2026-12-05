@@ -39,8 +39,15 @@ Current state, in one place. The **Card** below is the front door of the whole s
 
 **Date:** 2026-12-04 (Friday) — **the 90-day decision, and `/audit` #3 the same day.** The audit cut far more than it added: the nightly build is retired and the evening check-in is the one daily entry point.
 
-**Tomorrow:** Saturday 12-05 — a weekend. Floors only; nothing professional is owed.
-**First move tonight:** 8:00, kids down → `/checkin`. Then 10:25, phone on the charger, Carnegie in hand.
+**Checked in:** Friday 12-04, evening. Did: a call with D., the life log running again, the smile card with me all day. Mattered: the card, a lot of time with my wife, most of the evening off my phone.
+
+**Tomorrow:** Saturday 12-05 — a weekend, **floors only: a mental and physical health day.** Nothing is fixed on the day.
+- Reset and relax.
+- The big clean of the house.
+- Presence with the kids, or the brick: either one makes the day count.
+- Something for Ian or D. only if the time allows. A bonus I name, never owed; not married to it.
+
+**First move:** tonight at 10:25, phone on the charger, Carnegie in hand. Saturday: reset first, then the clean.
 **The floor:** 🧱 the brick + the Ian block (bad day: 30 minutes of Ian still counts)
 
 > **🎯 THE NEXT 90 DAYS — fixed floors, one push.** Dec 4 → Mar 4.
@@ -83,7 +90,9 @@ Current state, in one place. The **Card** below is the front door of the whole s
 
 ### ⚠️ Outstanding
 
-**1. 🛠 Ian's ledger row is still blank.** What's actually in flight, one line each — at Monday's first block.
+**1. 🛠 Ian's ledger row is still blank.** Two items named at the 12-04 check-in: finish the deliverable in progress, and begin working on the Trello board. Write them into the row at Monday's first block.
+
+**2. 🛠 D. gave me a few documents to read** (12-04 call). Still to do.
 
 *The Ian block goes on my own calendar by hand, as needed (my call, 12-04). Nothing places it for me.*
 
@@ -129,14 +138,15 @@ Current state, in one place. The **Card** below is the front door of the whole s
 - 🧱 Brick: 0 — restarts tonight
 - 🛠 Ian hours this week: starts Monday 12-07 (0 of 10)
 
-**Stopped at:** 12-04 — `/audit` #3 closed. The system is smaller than it was this morning and nothing in it is waiting on a machine.
+**Stopped at:** 12-04 — first evening check-in filed. Call with D. done; his documents are still to read; Ian's deliverable is still to finish.
 
 **Next step, in this order:**
-1. **Tonight, 8:00:** `/checkin`. Three lines.
-2. **Tonight, 10:25:** phone on the charger, Carnegie in hand.
+1. **Tonight, 10:25:** phone on the charger, Carnegie in hand.
+2. **Saturday 12-05:** the mental and physical health day. Reset, relax, the big clean.
 3. **Sunday 12-06:** the 15-minute review (`/checkin` runs it). Monday's top three. Talk the plan through with my wife.
-4. **Monday 12-07:** first Ian block, before anything else. Fill the ledger row while you're in it.
-5. **Friday 12-11:** follow up with K.
+4. **Monday 12-07:** first Ian block, before anything else: finish the deliverable in progress, begin on the Trello board, and fill the ledger row while you're in it.
+5. **When there's room:** read the documents D. sent.
+6. **Friday 12-11:** follow up with K.
 
 *Nothing else is owed. The dark lanes carry no debt, and a floors-only day is a complete day.*
 
