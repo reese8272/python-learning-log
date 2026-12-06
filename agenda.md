@@ -37,17 +37,17 @@ Current state, in one place. The **Card** below is the front door of the whole s
 ## 📍 The Card
 *Kept current by `/checkin` — this always reflects NOW, not history. (Older lines live in git history.)*
 
-**Date:** 2026-12-04 (Friday) — **the 90-day decision, and `/audit` #3 the same day.** The audit cut far more than it added: the nightly build is retired and the evening check-in is the one daily entry point.
+**Date:** 2026-12-05 (Saturday) — a weekend day, floors only. Day 2 of the 90 (`/audit` #3 and the 90-day decision were Friday 12-04).
 
-**Checked in:** Friday 12-04, evening. Did: a call with D., the life log running again, the smile card with me all day. Mattered: the card, a lot of time with my wife, most of the evening off my phone.
+**Checked in:** Saturday 12-05, evening. Did: relaxed and hung out with the fam, kept smiling, got some chores done; a nice chill day. Mattered: parenting was really good today, and a lot of fun with the kids.
 
-**Tomorrow:** Saturday 12-05 — a weekend, **floors only: a mental and physical health day.** Nothing is fixed on the day.
-- Reset and relax.
-- The big clean of the house.
+**Tomorrow:** Sunday 12-06 — a weekend, **floors only: FOOTBALL SUNDAY.** Nothing else is fixed on the day.
+- Football.
 - Presence with the kids, or the brick: either one makes the day count.
-- Something for Ian or D. only if the time allows. A bonus I name, never owed; not married to it.
+- 8:00, kids down: the 15-minute Sunday review (`/checkin` runs it).
+- 10:25: phone on the charger, Carnegie in hand.
 
-**First move:** tonight at 10:25, phone on the charger, Carnegie in hand. Saturday: reset first, then the clean.
+**First move:** tonight at 10:25, phone on the charger, Carnegie in hand. Sunday: football.
 **The floor:** 🧱 the brick + the Ian block (bad day: 30 minutes of Ian still counts)
 
 > **🎯 THE NEXT 90 DAYS — fixed floors, one push.** Dec 4 → Mar 4.
@@ -127,26 +127,25 @@ Current state, in one place. The **Card** below is the front door of the whole s
 
 ### 🧱 Builds (protect)
 
-- **🧱 The brick** — 10:25pm, phone on charger FIRST → book in hand (Carnegie). **One cue, two jobs:** it is also the fixed part of sleep. The 10:25 alarm is confirmed set (12-04). 🔧 **Installing.** Restarts tonight.
+- **🧱 The brick** — 10:25pm, phone on charger FIRST → book in hand (Carnegie). **One cue, two jobs:** it is also the fixed part of sleep. The 10:25 alarm is confirmed set (12-04). 🔧 **Installing.** Restarted 12-04.
 - **😊 This week's principle — Smile.** *If I see someone — my wife, the kids, anyone — then I smile first, before I say anything.* Notecard taped to the edge of the monitor 12-04. 🔧 **Installing.** Backlog: top of `readings/how-to-win-friends-and-influence-people/summary.md`.
 - **🚶 Movement** — the walking pad beside the desk, ~20 minutes after dropoff (bad day: 5). 🔧 **Installing.**
 - **📵 The phone drawer** — 5:00–8:00, phone in the drawer. **Not installed yet; goes in the week of 12-14.** One thing at a time.
 
 **Install order:** week 1 (12-07), the evening check-in and the Ian block · week 2 (12-14), the phone drawer.
 
-**Streaks:** all restart today. No commentary, no archaeology.
-- 🧱 Brick: 0 — restarts tonight
+**Streaks:**
+- 🧱 Brick: 1 (Fri 12-04). Tonight's is at 10:25.
 - 🛠 Ian hours this week: starts Monday 12-07 (0 of 10)
 
-**Stopped at:** 12-04 — first evening check-in filed. Call with D. done; his documents are still to read; Ian's deliverable is still to finish.
+**Stopped at:** 12-05 — a nice chill Saturday with the fam; some chores done. D.'s documents are still to read; Ian's deliverable is still to finish.
 
 **Next step, in this order:**
 1. **Tonight, 10:25:** phone on the charger, Carnegie in hand.
-2. **Saturday 12-05:** the mental and physical health day. Reset, relax, the big clean.
-3. **Sunday 12-06:** the 15-minute review (`/checkin` runs it). Monday's top three. Talk the plan through with my wife.
-4. **Monday 12-07:** first Ian block, before anything else: finish the deliverable in progress, begin on the Trello board, and fill the ledger row while you're in it.
-5. **When there's room:** read the documents D. sent.
-6. **Friday 12-11:** follow up with K.
+2. **Sunday 12-06:** football. At 8:00, the 15-minute review (`/checkin` runs it). Monday's top three. Talk the plan through with my wife.
+3. **Monday 12-07:** first Ian block, before anything else: finish the deliverable in progress, begin on the Trello board, and fill the ledger row while you're in it.
+4. **When there's room:** read the documents D. sent.
+5. **Friday 12-11:** follow up with K.
 
 *Nothing else is owed. The dark lanes carry no debt, and a floors-only day is a complete day.*
 
