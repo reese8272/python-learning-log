@@ -47,7 +47,7 @@ If anything in **Owed** below has been outstanding more than 48 hours, every ses
 | # | Client / product | The work | Committed | Due | Status |
 |---|---|---|---|---|---|
 | 1 | Ian | *(still needs filling — what's actually in flight, one line each)* | **2026-12-04:** 10 hrs/week for 90 days (to 03-04) | First block **Mon 2026-12-07** | 🔴 **Still blank as of 2026-12-04.** The 90-day decision makes this lane **the push**, so the work is real even though this row can't name it yet. **Fill it at Monday's first block (12-07).** Generic wording only — this repo is public. |
-| 2 | The startup client (D.) | *(respond mode — nothing planned by design)* | — | When they call | 🟡 A row appears here only when a call turns into committed work. |
+| 2 | The startup client (D.) | New tasks from two calls on Mon 2026-12-07, plus the documents from the 12-04 call | **2026-12-07** | None stated | 🟡 Review and start implementing on Tue 12-08 (90 minutes, the last block before 5:00). |
 
 ---
 

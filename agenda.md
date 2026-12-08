@@ -37,17 +37,19 @@ Current state, in one place. The **Card** below is the front door of the whole s
 ## 📍 The Card
 *Kept current by `/checkin` — this always reflects NOW, not history. (Older lines live in git history.)*
 
-**Date:** 2026-12-05 (Saturday) — a weekend day, floors only. Day 2 of the 90 (`/audit` #3 and the 90-day decision were Friday 12-04).
+**Date:** 2026-12-08 (Tuesday). Day 5 of the 90.
 
-**Checked in:** Saturday 12-05, evening. Did: relaxed and hung out with the fam, kept smiling, got some chores done; a nice chill day. Mattered: parenting was really good today, and a lot of fun with the kids.
+**Checked in:** Tuesday 12-08, 9:55am, for Monday 12-07. Did: a full workday on the business: two calls with D. (more tasks from him), Ian work (~4.2 hrs, $148), and one or two potential client leads. Then relaxed with my wife, wrapping gifts and watching football. Mattered: continuous progress towards my business and work.
 
-**Tomorrow:** Sunday 12-06 — a weekend, **floors only: FOOTBALL SUNDAY.** Nothing else is fixed on the day.
-- Football.
-- Presence with the kids, or the brick: either one makes the day count.
-- 8:00, kids down: the 15-minute Sunday review (`/checkin` runs it).
-- 10:25: phone on the charger, Carnegie in hand.
+**Today:** Tuesday 12-08. No Cognizant meetings. Planned at 10:00, as placed:
+- Now: walking pad, 5 minutes
+- **10:15–12:15: Ian block** (bad day: 30 minutes)
+- 12:15–1:00: lunch, an open gap
+- 1:00–3:30: Cognizant, finish the project
+- 3:30–5:00: D., review his tasks and start implementing (stops at 5:00; the rest carries to tomorrow)
+- 5:00: phone in the drawer, family · 10:25: phone on the charger, Carnegie in hand
 
-**First move:** tonight at 10:25, phone on the charger, Carnegie in hand. Sunday: football.
+**First move:** 5 minutes on the walking pad, then the Ian block at 10:15.
 **The floor:** 🧱 the brick + the Ian block (bad day: 30 minutes of Ian still counts)
 
 > **🎯 THE NEXT 90 DAYS — fixed floors, one push.** Dec 4 → Mar 4.
@@ -92,7 +94,7 @@ Current state, in one place. The **Card** below is the front door of the whole s
 
 **1. 🛠 Ian's ledger row is still blank.** Two items named at the 12-04 check-in: finish the deliverable in progress, and begin working on the Trello board. Write them into the row at Monday's first block.
 
-**2. 🛠 D. gave me a few documents to read** (12-04 call). Still to do.
+**2. 🛠 D.: the documents from the 12-04 call, plus new tasks from Monday's two calls.** Review them and start implementing: today, 3:30–5:00.
 
 *The Ian block goes on my own calendar by hand, as needed (my call, 12-04). Nothing places it for me.*
 
@@ -135,16 +137,16 @@ Current state, in one place. The **Card** below is the front door of the whole s
 **Install order:** week 1 (12-07), the evening check-in and the Ian block · week 2 (12-14), the phone drawer.
 
 **Streaks:**
-- 🧱 Brick: 1 (Fri 12-04). Tonight's is at 10:25.
-- 🛠 Ian hours this week: starts Monday 12-07 (0 of 10)
+- 🧱 Brick: done Monday night (12-07). Tonight's is at 10:25.
+- 🛠 Ian hours this week: **4.2 of 10** (Mon 12-07: $148 at $35/hr)
 
-**Stopped at:** 12-05 — a nice chill Saturday with the fam; some chores done. D.'s documents are still to read; Ian's deliverable is still to finish.
+**Stopped at:** 12-08, 10:00 — Monday was full and good: Ian work, two calls with D., a lead or two. Today is planned.
 
 **Next step, in this order:**
-1. **Tonight, 10:25:** phone on the charger, Carnegie in hand.
-2. **Sunday 12-06:** football. At 8:00, the 15-minute review (`/checkin` runs it). Monday's top three. Talk the plan through with my wife.
-3. **Monday 12-07:** first Ian block, before anything else: finish the deliverable in progress, begin on the Trello board, and fill the ledger row while you're in it.
-4. **When there's room:** read the documents D. sent.
+1. **Today, 10:15–12:15:** the Ian block.
+2. **1:00–3:30:** Cognizant, finish the project.
+3. **3:30–5:00:** D.'s tasks, review and start implementing.
+4. **Tonight, 8:00:** `/checkin` for today and Wednesday. **10:25:** phone on the charger, Carnegie in hand.
 5. **Friday 12-11:** follow up with K.
 
 *Nothing else is owed. The dark lanes carry no debt, and a floors-only day is a complete day.*
